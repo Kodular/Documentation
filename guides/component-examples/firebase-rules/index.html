@@ -8760,7 +8760,7 @@
 <p><strong>Never</strong> set read and write to <code>true</code> in a production environment. Your database can be hacked easily and worse, can be wiped clean by unauthorized users.</p>
 </div>
 <h3 id="authenticated-only-mode">Authenticated-only mode<a class="headerlink" href="#authenticated-only-mode" title="Permanent link">&para;</a></h3>
-<p>You can enable only authenticated users to read and write tags in your database. Users can be authenticated using the <a href="https://docs.kodular.io/components/google/firebase-authentication/" target="target">Firebase Authentication</a> component. 
+<p>You can enable only authenticated users to read and write tags in your database. Users can be authenticated using the <a href="https://docs.kodular.io/components/google/firebase-authentication/" target>Firebase Authentication</a> component. 
 <div class="highlight"><pre><span></span><code>{
   "rules": {
     ".read" : "auth.uid != null",
@@ -8852,7 +8852,7 @@
 <ul>
 <li><code>data</code></li>
 </ul>
-<p>This variable holds the current value of the database tag. You can use <code>data.val()</code> to fetch the value, or use <code>data.hasChild(child)</code> to check if it has the specified child. Firebase also provides several other functions you can use on your data. More information can be found <a href="https://firebase.google.com/docs/rules/data-validation" target="target">here</a></p>
+<p>This variable holds the current value of the database tag. You can use <code>data.val()</code> to fetch the value, or use <code>data.hasChild(child)</code> to check if it has the specified child. Firebase also provides several other functions you can use on your data. More information can be found <a href="https://firebase.google.com/docs/rules/data-validation" target>here</a></p>
 <ul>
 <li><code>newData</code>
 This variable holds the value the user is attempting to write to the database. <code>newData</code> also supports <code>val</code>, <code>hasChild</code>, and other functions that <code>data</code> has.</li>
@@ -8876,10 +8876,10 @@ The more complex your database structure is, the harder it is to write coherent 
 <p>Firebase Rules are great for securing your database and channeling users to the right tags and values. With the right set of rules, your database will be practically unhackable!</p>
 <h3 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Permanent link">&para;</a></h3>
 <ul>
-<li><a href="https://firebase.google.com/docs/rules" target="target">Firebase Security Rules</a></li>
-<li><a href="https://firebase.google.com/docs/rules/basics" target="target">Basic Security Rules</a></li>
-<li><a href="https://howtofirebase.com/firebase-security-rules-88d94606ce4a" target="target">Firebase Security &amp; Rules - Medium</a></li>
-<li><a href="https://gist.github.com/codediodeio/6dbce1305b9556c2136492522e2100f6" target="target">Common Firebase Rules</a></li>
+<li><a href="https://firebase.google.com/docs/rules" target>Firebase Security Rules</a></li>
+<li><a href="https://firebase.google.com/docs/rules/basics" target>Basic Security Rules</a></li>
+<li><a href="https://howtofirebase.com/firebase-security-rules-88d94606ce4a" target>Firebase Security &amp; Rules - Medium</a></li>
+<li><a href="https://gist.github.com/codediodeio/6dbce1305b9556c2136492522e2100f6" target>Common Firebase Rules</a></li>
 </ul>
 
 
