@@ -13,7 +13,7 @@
   min-height: calc(100vh - 8.5rem);
 }
 
-@media screen and (max-width: 76.234em) {
+@media screen and (max-width: 76.234375em) {
   .md-sidebar--primary {
     min-height: calc(100% - 0.8rem);
   }
@@ -33,8 +33,10 @@
   backdrop-filter: none;
 }
 
-[data-md-color-scheme="slate"] .md-header {
-  color: var(--kd-fg);
+@media screen {
+  [data-md-color-scheme="slate"] .md-header {
+    color: var(--kd-fg);
+  }
 }
 
 .md-header__topic:first-child {
@@ -50,9 +52,14 @@
   box-shadow: none;
 }
 
+/* The toolbar buttons sit close together, as in Creator. */
+.md-tabs__item {
+  padding-left: 0.2rem;
+  padding-right: 0.2rem;
+}
+
 .md-tabs__item--active {
   border-bottom: 0;
-  border-color: var(--kd-tab-active-border);
 }
 
 .md-tabs__link {
@@ -68,8 +75,15 @@
   opacity: 1;
 }
 
-[data-md-color-scheme="slate"] .md-tabs__link {
-  color: var(--kd-fg);
+@media screen {
+  [data-md-color-scheme="slate"] .md-tabs__link {
+    color: var(--kd-fg);
+  }
+
+  [data-md-color-scheme="slate"] .md-tabs__link:hover,
+  [data-md-color-scheme="slate"] .md-tabs__link:focus {
+    color: var(--kd-fg);
+  }
 }
 
 .md-tabs__link:hover,
@@ -78,11 +92,6 @@
   background-color: var(--kd-bg-hover);
   border-color: var(--kd-primary);
   opacity: 1;
-}
-
-[data-md-color-scheme="slate"] .md-tabs__link:hover,
-[data-md-color-scheme="slate"] .md-tabs__link:focus {
-  color: var(--kd-fg);
 }
 
 .md-tabs__item--active .md-tabs__link {

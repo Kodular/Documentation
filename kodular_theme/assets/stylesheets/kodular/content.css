@@ -170,7 +170,7 @@ article.md-typeset {
 /* Rendered blocks. Creator's workspace: blocks sit on the panel, and a wide one scrolls
  * inside the page instead of pushing the page wide. */
 .block {
-  margin: 10px 0;
+  margin: 10px;
   max-width: 100%;
   overflow-x: auto;
 }
@@ -179,10 +179,17 @@ article.md-typeset {
   background-color: transparent;
 }
 
+/* The bundled Blockly injects white labels on every block; Creator labels these light fills dark. */
+.block[ai2-block="event"] .blocklyText,
+.block[ai2-block="property"][value*="getter%22:%20true"] .blocklyText {
+  fill: var(--kd-chip-on-light);
+}
+
 /* Event parameters. Kodular Creator's own styling for the parameter fields of an event
  * block; the theme's script tags the fields, this paints their rects. */
 .event-parameter > rect {
   fill: var(--kd-event-param-fill);
+  fill-opacity: 1;
   stroke: var(--kd-event-param-stroke);
   stroke-width: 2;
 }
@@ -328,19 +335,19 @@ article.md-typeset {
 }
 
 img[src*="#phone"] {
-  height: 300px !important;
+  height: 300px;
   display: block;
   margin: 0 auto;
 }
 
 img[src*="#phInline"] {
-  height: 300px !important;
+  height: 300px;
   margin: 0 auto;
   display: inline;
 }
 
 img[src*="#animationUtilsPreview"] {
-  height: 300px !important;
+  height: 300px;
   float: right;
 }
 
@@ -391,7 +398,7 @@ img[src*="#animationUtilsPreview"] {
   left: 5.5em;
   width: 20%;
   height: 0em;
-  border-bottom: 2em solid var(--md-primary-bg-color);
+  border-bottom: 2em solid var(--kd-mockup-field);
   border-left: 0.8em solid transparent;
   border-right: 0.8em solid transparent;
 }
@@ -405,7 +412,7 @@ img[src*="#animationUtilsPreview"] {
   width: calc(100% - 6em);
   height: 1.2em;
   border-radius: 2px;
-  background-color: var(--md-primary-bg-color);
+  background-color: var(--kd-mockup-field);
 }
 
 .browser-mockup > * {
