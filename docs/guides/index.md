@@ -61,11 +61,11 @@ The "how to perform the function of a component" part is configured by using the
 ## Types of Components
 
 
- * **<span class="keyword">Visible Components</span>:** The components that can be viewed in the _Viewer_ panel  of the _Designer_ page are known as Visible Component. They are visible to the user in the app and the user
+ * <span class="keyword">Visible Components</span>: The components that can be viewed in the _Viewer_ panel  of the _Designer_ page are known as Visible Component. They are visible to the user in the app and the user
   can interact with it directly and help in building the User Interface of the app.
 <br>
 
- * **<span class="keyword">Non-Visible Components</span>:** The components that are not viewed in the _Viewer_
+ * <span class="keyword">Non-Visible Components</span>: The components that are not viewed in the _Viewer_
    panel of the _Designer_ page are known as Non-Visible Component. They are the components that usually do other things like saving a _file_ to the device's storage, getting data from various sensors of the device
    etc. But, sometimes, these components may also be used to create visible elements in the app. For example,
    the **_Notifier_** component, which is a _Non-visible Component_ can be used to create a dialog which is visible on the device's screen.

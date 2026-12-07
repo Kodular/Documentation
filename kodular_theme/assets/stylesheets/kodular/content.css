@@ -371,14 +371,24 @@ img[src*="#phInline"] {
   color: var(--kd-fg-light);
 }
 
-/* Keyword fields: dashed pink outline, italic. */
-.keyword {
-  border-style: dashed;
-  border-radius: 10px;
-  border-width: 1.5px;
-  border-color: var(--kd-accent-border);
-  padding: 3px;
-  font-style: italic;
+/* Keyword chips. The terms a paragraph introduces, as "Components" or "Getter Block" in the
+ * Understanding Kodular and Hello World guides: a tint in the primary color, upright, with no
+ * outline. Whatever emphasis the page writes around the term, the chip itself is the emphasis.
+ * A chip that breaks over two lines comes out whole on each. */
+.md-typeset .keyword {
+  padding: 0.05em 0.4em;
+  border-radius: 0.25rem;
+  background-color: var(--kd-accent-transparent);
+  color: var(--kd-link);
+  font-style: normal;
+  font-weight: 500;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.md-typeset .keyword em {
+  font-style: normal;
+  font-weight: 500;
 }
 
 /* Browser mock-up. It frames light screenshots, so its bar stays light in both schemes;

@@ -101,7 +101,6 @@
   --kd-scrollbar: #aaaaaa;
   --kd-mark: rgba(255, 64, 129, 0.25);
   --kd-accent-transparent: rgba(69, 39, 160, 0.1);
-  --kd-accent-border: rgba(255, 64, 129, 0.61);
   --kd-column-tint: rgba(207, 196, 242, 0.35);
   --kd-mockup-bar: rgba(230, 230, 230, 0.7);
   --kd-nav-active-bg: #cfc4f2;
@@ -178,7 +177,6 @@
     --kd-scrollbar: #444444;
     --kd-mark: rgba(255, 64, 129, 0.35);
     --kd-accent-transparent: rgba(179, 157, 219, 0.16);
-    --kd-accent-border: rgba(255, 64, 129, 0.61);
     --kd-column-tint: rgba(33, 24, 60, 0.25);
     --kd-mockup-bar: rgba(230, 230, 230, 0.7);
     --kd-nav-active-bg: #21183c;
