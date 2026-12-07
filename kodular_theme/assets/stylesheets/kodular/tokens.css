@@ -68,6 +68,12 @@
   --kd-chip-enum: #9b59b6;
   --kd-chip-on-light: #111111;
   --kd-chip-on-dark: #ffffff;
+  /* Event block parameters (Creator's salmon boxes) and the browser mock-up's window dots; the same in both schemes. */
+  --kd-event-param-fill: #de8f6c;
+  --kd-event-param-stroke: #e7af96;
+  --kd-mockup-lamp-1: #ff4444;
+  --kd-mockup-lamp-2: #99bb33;
+  --kd-mockup-lamp-3: #ffbb55;
 }
 
 /* Light: Creator "Light" */

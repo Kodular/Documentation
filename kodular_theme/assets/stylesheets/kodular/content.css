@@ -179,6 +179,14 @@ article.md-typeset {
   background-color: transparent;
 }
 
+/* Event parameters. Kodular Creator's own styling for the parameter fields of an event
+ * block; the theme's script tags the fields, this paints their rects. */
+.event-parameter > rect {
+  fill: var(--kd-event-param-fill);
+  stroke: var(--kd-event-param-stroke);
+  stroke-width: 2;
+}
+
 /* Admonitions. Creator's dialog card: panel background with no tint, a hairline, a 4px
  * family bar on the left and the type icon in the family color. The base theme draws one
  * hue per type, identical for light and dark; these selectors replace all of it, and the
@@ -389,13 +397,26 @@ img[src*="#animationUtilsPreview"] {
 }
 
 /* Browser mock-up. It frames light screenshots, so its bar stays light in both schemes;
- * the tab and the url field are the header's white. The soft shadow and the traffic
- * lights of the old rule are gone: Creator has no soft shadows, and their colors have
- * no tokens. */
+ * the tab and the url field are the header's white, and the three window dots keep the
+ * old rule's colors through the lamp tokens. The old rule's soft shadow stays gone:
+ * Creator has no soft shadows. */
 .browser-mockup {
   position: relative;
   border-top: 2em solid var(--kd-mockup-bar);
   border-radius: 3px 3px 0 0;
+}
+
+.browser-mockup:before {
+  display: block;
+  position: absolute;
+  content: '';
+  top: -1.25em;
+  left: 1em;
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background-color: var(--kd-mockup-lamp-1);
+  box-shadow: 0 0 0 2px var(--kd-mockup-lamp-1), 1.5em 0 0 2px var(--kd-mockup-lamp-2), 3em 0 0 2px var(--kd-mockup-lamp-3);
 }
 
 .browser-mockup.with-tab:after {
