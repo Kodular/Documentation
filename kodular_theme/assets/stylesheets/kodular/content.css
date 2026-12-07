@@ -186,8 +186,9 @@ article.md-typeset {
   background-color: transparent;
 }
 
-/* The bundled Blockly injects white labels on every block; Creator labels these light fills dark. */
-.block[ai2-block="event"] .blocklyText,
+/* Block labels follow Kodular Creator's own blocks: white on the orange event, purple method
+ * and dark green setter blocks (the bundled Blockly's default), dark on the light green getter
+ * blocks. The getter's `value` attribute carries `getter%22:%20true`. */
 .block[ai2-block="property"][value*="getter%22:%20true"] .blocklyText {
   fill: var(--kd-chip-on-light);
 }
