@@ -346,11 +346,6 @@ img[src*="#phInline"] {
   display: inline;
 }
 
-img[src*="#animationUtilsPreview"] {
-  height: 300px;
-  float: right;
-}
-
 /* Captions under images. */
 .img-caption {
   text-align: center;
