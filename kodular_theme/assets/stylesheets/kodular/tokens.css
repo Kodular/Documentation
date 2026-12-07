@@ -89,7 +89,6 @@
   --kd-fg-lighter: #767676;
   --kd-fg-lightest: rgba(0, 0, 0, 0.07);
   --kd-bg: #ffffff;
-  --kd-bg-canvas: #ffffff;
   --kd-bg-bar: #ffffff;
   --kd-bg-hover: #eeeeee;
   --kd-bg-selected: #cfc4f2;
@@ -167,7 +166,6 @@
     --kd-fg-lighter: #bbbbbb;
     --kd-fg-lightest: rgba(255, 255, 255, 0.08);
     --kd-bg: #111111;
-    --kd-bg-canvas: #333333;
     --kd-bg-bar: #222222;
     --kd-bg-hover: #222222;
     --kd-bg-selected: #21183c;

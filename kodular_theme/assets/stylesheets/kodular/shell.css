@@ -30,17 +30,6 @@
   box-shadow: none; /* its top line would double the header's hairline */
 }
 
-/* Columns. Outside the grid the canvas shows; the three columns sit on one outlined panel. */
-.md-main {
-  background-color: var(--kd-bg-canvas);
-}
-
-.md-main__inner {
-  background-color: var(--kd-bg);
-  border-left: 1px solid var(--kd-border);
-  border-right: 1px solid var(--kd-border);
-}
-
 /* Primary sidebar. A panel with a hairline on its right. The base theme leaves the sidebar
  * box itself without a height and sizes the scroll area instead, so the scroll area carries
  * the hairline that has to run the full column. */
