@@ -8,9 +8,6 @@ repo_name = "Kodular Docs"
 repo_url = "https://github.com/Kodular/Documentation"
 edit_uri = "blob/master/docs/"
 copyright = "&copy; 2026 Kodular"
-extra_css = [
-  "assets/css/extra.css",
-]
 extra_javascript = [
   "assets/js/blockly_compressed.js",
   "assets/js/extra.js",

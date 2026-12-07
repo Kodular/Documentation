@@ -2,3 +2,448 @@
  * Kodular Docs theme: page content. Typography, headings, links, tables, admonitions, code, chips,
  * rendered blocks and the image helpers the pages use. Colors come from tokens.css; no color literals.
  */
+
+/* Body text. Creator's reading size: 16px on 1.6 in the panel foreground color. */
+article.md-typeset {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--kd-fg);
+}
+
+/* Headings. h1 is neutral; h2 is Creator's purple section title with a hairline underneath;
+ * h3 and below are neutral item names, captions of a size. No uppercase labels. */
+.md-typeset h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--kd-fg);
+}
+
+.md-typeset h2 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--kd-link);
+  border-bottom: 1px solid var(--kd-border);
+}
+
+.md-typeset h3 {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--kd-fg);
+}
+
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--kd-fg-light);
+  text-transform: none;
+}
+
+/* Links. Purple like everything interactive; underlined only on hover. */
+.md-typeset a {
+  text-decoration: none;
+}
+
+.md-typeset a:hover,
+.md-typeset a:focus {
+  text-decoration: underline;
+}
+
+/* Code. Inline code and code blocks sit on the workspace color, framed by a hairline. */
+.md-typeset code {
+  font-size: 0.85em;
+  border: 1px solid var(--kd-border);
+  border-radius: 0.25rem;
+}
+
+.md-typeset pre {
+  background-color: var(--kd-code-bg);
+  border: 1px solid var(--kd-border);
+  border-radius: 0.2rem;
+}
+
+.md-typeset pre > code {
+  border: 0;
+  border-radius: 0.2rem;
+}
+
+/* Tables. The wrapper the theme script adds is one outlined box that scrolls sideways; the
+ * table fills it flush, headers are purple and the first column carries the selected tint. */
+.md-typeset__scrollwrap,
+.md-typeset .admonition .md-typeset__scrollwrap,
+.md-typeset details .md-typeset__scrollwrap {
+  margin: 1em 0;
+  background-color: var(--kd-bg);
+  border: 1px solid var(--kd-border);
+  border-radius: 0.2rem;
+}
+
+.md-typeset__scrollwrap .md-typeset__table,
+.md-typeset .admonition .md-typeset__scrollwrap .md-typeset__table,
+.md-typeset details .md-typeset__scrollwrap .md-typeset__table {
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.md-typeset__scrollwrap .md-typeset__table table {
+  border: 0;
+  border-radius: 0;
+}
+
+.md-typeset__scrollwrap table:not([class]) th {
+  color: var(--kd-link);
+  font-weight: 500;
+}
+
+.md-typeset__scrollwrap td:first-child {
+  background-color: var(--kd-column-tint);
+}
+
+/* Chips. Creator's block-type fills, in both schemes; the text follows its fill. */
+.chip {
+  box-sizing: border-box;
+  padding: 1pt 4pt 1.5pt 3pt;
+  border-radius: 3px;
+  font-size: 0.6rem;
+  white-space: nowrap;
+  user-select: none;
+  color: var(--kd-chip-on-dark);
+}
+
+.chip-rw,
+.chip-unknown,
+.chip-list,
+.chip-color,
+.chip-boolean,
+.chip-component,
+.chip-any {
+  color: var(--kd-chip-on-light);
+}
+
+.chip-rw,
+.chip-unknown {
+  background-color: var(--kd-chip-rw);
+}
+
+.chip-bd {
+  background-color: var(--kd-chip-bd);
+}
+
+.chip-number {
+  background-color: var(--kd-chip-number);
+}
+
+.chip-text {
+  background-color: var(--kd-chip-text);
+}
+
+.chip-list {
+  background-color: var(--kd-chip-list);
+}
+
+.chip-color {
+  background-color: var(--kd-chip-color);
+}
+
+.chip-boolean {
+  background-color: var(--kd-chip-boolean);
+}
+
+.chip-component {
+  background-color: var(--kd-chip-component);
+}
+
+.chip-any {
+  background-color: var(--kd-chip-any);
+}
+
+.chip-enum {
+  background-color: var(--kd-chip-enum);
+}
+
+/* In dark, the black chip keeps an outline so it stays visible on the dark panel. */
+[data-md-color-scheme="slate"] .chip-bd {
+  border: 1px solid var(--kd-border);
+}
+
+/* Rendered blocks. Creator's workspace: blocks sit on the panel, and a wide one scrolls
+ * inside the page instead of pushing the page wide. */
+.block {
+  margin: 10px 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.block .blocklySvg {
+  background-color: transparent;
+}
+
+/* Admonitions. Creator's dialog card: panel background with no tint, a hairline, a 4px
+ * family bar on the left and the type icon in the family color. The base theme draws one
+ * hue per type, identical for light and dark; these selectors replace all of it, and the
+ * icon masks (the per-type drawing) are left to the base theme. */
+.md-typeset .admonition.note,
+.md-typeset details.note,
+.md-typeset .admonition.abstract,
+.md-typeset details.abstract,
+.md-typeset .admonition.info,
+.md-typeset details.info,
+.md-typeset .admonition.tip,
+.md-typeset details.tip,
+.md-typeset .admonition.success,
+.md-typeset details.success,
+.md-typeset .admonition.question,
+.md-typeset details.question,
+.md-typeset .admonition.warning,
+.md-typeset details.warning,
+.md-typeset .admonition.caution,
+.md-typeset details.caution,
+.md-typeset .admonition.failure,
+.md-typeset details.failure,
+.md-typeset .admonition.danger,
+.md-typeset details.danger,
+.md-typeset .admonition.bug,
+.md-typeset details.bug,
+.md-typeset .admonition.example,
+.md-typeset details.example,
+.md-typeset .admonition.quote,
+.md-typeset details.quote {
+  background-color: var(--kd-bg);
+  border: 1px solid var(--kd-border);
+  border-radius: 0.2rem;
+}
+
+/* Title and text. The base theme sets the title in bold; Creator's titles are medium. */
+.md-typeset .admonition-title,
+.md-typeset summary {
+  color: var(--kd-fg);
+  font-weight: 500;
+}
+
+/* Neutral family: note, abstract, info, question, example, quote, bug. */
+.md-typeset .admonition.note,
+.md-typeset details.note,
+.md-typeset .admonition.abstract,
+.md-typeset details.abstract,
+.md-typeset .admonition.info,
+.md-typeset details.info,
+.md-typeset .admonition.question,
+.md-typeset details.question,
+.md-typeset .admonition.example,
+.md-typeset details.example,
+.md-typeset .admonition.quote,
+.md-typeset details.quote,
+.md-typeset .admonition.bug,
+.md-typeset details.bug {
+  border-left: 4px solid var(--kd-adm-neutral);
+}
+
+.md-typeset .note > .admonition-title:before,
+.md-typeset .note > summary:before,
+.md-typeset .abstract > .admonition-title:before,
+.md-typeset .abstract > summary:before,
+.md-typeset .info > .admonition-title:before,
+.md-typeset .info > summary:before,
+.md-typeset .question > .admonition-title:before,
+.md-typeset .question > summary:before,
+.md-typeset .example > .admonition-title:before,
+.md-typeset .example > summary:before,
+.md-typeset .quote > .admonition-title:before,
+.md-typeset .quote > summary:before,
+.md-typeset .bug > .admonition-title:before,
+.md-typeset .bug > summary:before {
+  background-color: var(--kd-adm-neutral);
+}
+
+.md-typeset .note > .admonition-title:after,
+.md-typeset .note > summary:after,
+.md-typeset .abstract > .admonition-title:after,
+.md-typeset .abstract > summary:after,
+.md-typeset .info > .admonition-title:after,
+.md-typeset .info > summary:after,
+.md-typeset .question > .admonition-title:after,
+.md-typeset .question > summary:after,
+.md-typeset .example > .admonition-title:after,
+.md-typeset .example > summary:after,
+.md-typeset .quote > .admonition-title:after,
+.md-typeset .quote > summary:after,
+.md-typeset .bug > .admonition-title:after,
+.md-typeset .bug > summary:after {
+  color: var(--kd-adm-neutral);
+}
+
+/* Success family: tip, success. */
+.md-typeset .admonition.tip,
+.md-typeset details.tip,
+.md-typeset .admonition.success,
+.md-typeset details.success {
+  border-left: 4px solid var(--kd-adm-success);
+}
+
+.md-typeset .tip > .admonition-title:before,
+.md-typeset .tip > summary:before,
+.md-typeset .success > .admonition-title:before,
+.md-typeset .success > summary:before {
+  background-color: var(--kd-adm-success);
+}
+
+.md-typeset .tip > .admonition-title:after,
+.md-typeset .tip > summary:after,
+.md-typeset .success > .admonition-title:after,
+.md-typeset .success > summary:after {
+  color: var(--kd-adm-success);
+}
+
+/* Warning family: warning, caution. */
+.md-typeset .admonition.warning,
+.md-typeset details.warning,
+.md-typeset .admonition.caution,
+.md-typeset details.caution {
+  border-left: 4px solid var(--kd-adm-warning);
+}
+
+.md-typeset .warning > .admonition-title:before,
+.md-typeset .warning > summary:before,
+.md-typeset .caution > .admonition-title:before,
+.md-typeset .caution > summary:before {
+  background-color: var(--kd-adm-warning);
+}
+
+.md-typeset .warning > .admonition-title:after,
+.md-typeset .warning > summary:after,
+.md-typeset .caution > .admonition-title:after,
+.md-typeset .caution > summary:after {
+  color: var(--kd-adm-warning);
+}
+
+/* Danger family: danger, failure. */
+.md-typeset .admonition.danger,
+.md-typeset details.danger,
+.md-typeset .admonition.failure,
+.md-typeset details.failure {
+  border-left: 4px solid var(--kd-adm-danger);
+}
+
+.md-typeset .danger > .admonition-title:before,
+.md-typeset .danger > summary:before,
+.md-typeset .failure > .admonition-title:before,
+.md-typeset .failure > summary:before {
+  background-color: var(--kd-adm-danger);
+}
+
+.md-typeset .danger > .admonition-title:after,
+.md-typeset .danger > summary:after,
+.md-typeset .failure > .admonition-title:after,
+.md-typeset .failure > summary:after {
+  color: var(--kd-adm-danger);
+}
+
+/* Mark and ins. mark keeps the base theme's rule, which reads the token; the ^^Advanced^^
+ * label is a link-colored word, not an underlined one. */
+.md-typeset ins {
+  color: var(--kd-link);
+  text-decoration: none;
+}
+
+/* Image helpers carried over from the retired stylesheet.
+ * .preview-img and the fixed-height screenshot images. */
+.preview-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+img[src*="#phone"] {
+  height: 300px !important;
+  display: block;
+  margin: 0 auto;
+}
+
+img[src*="#phInline"] {
+  height: 300px !important;
+  margin: 0 auto;
+  display: inline;
+}
+
+img[src*="#animationUtilsPreview"] {
+  height: 300px !important;
+  float: right;
+}
+
+/* Captions under images. */
+.img-caption {
+  text-align: center;
+  color: var(--kd-fg-light);
+}
+
+/* Keyword fields: dashed pink outline, italic. */
+.keyword {
+  border-style: dashed;
+  border-radius: 10px;
+  border-width: 1.5px;
+  border-color: var(--kd-accent-border);
+  padding: 3px;
+  font-style: italic;
+}
+
+/* Browser mock-up. It frames light screenshots, so its bar stays light in both schemes;
+ * the tab and the url field are the header's white. The soft shadow and the traffic
+ * lights of the old rule are gone: Creator has no soft shadows, and their colors have
+ * no tokens. */
+.browser-mockup {
+  position: relative;
+  border-top: 2em solid var(--kd-mockup-bar);
+  border-radius: 3px 3px 0 0;
+}
+
+.browser-mockup.with-tab:after {
+  display: block;
+  position: absolute;
+  content: '';
+  top: -2em;
+  left: 5.5em;
+  width: 20%;
+  height: 0em;
+  border-bottom: 2em solid var(--md-primary-bg-color);
+  border-left: 0.8em solid transparent;
+  border-right: 0.8em solid transparent;
+}
+
+.browser-mockup.with-url:after {
+  display: block;
+  position: absolute;
+  content: '';
+  top: -1.6em;
+  left: 5.5em;
+  width: calc(100% - 6em);
+  height: 1.2em;
+  border-radius: 2px;
+  background-color: var(--md-primary-bg-color);
+}
+
+.browser-mockup > * {
+  display: block;
+}
+
+/* The Pre-requisites heading on the guides: its hairline moves below the intro paragraph. */
+#pre-requisites {
+  border-bottom: 0;
+  margin-bottom: 0;
+}
+
+#pre-requisites + p {
+  margin-top: 0;
+  border-bottom: 1px solid var(--kd-border);
+}
+
+/* Long words break instead of pushing the page wide. */
+.md-content__inner {
+  word-break: break-word;
+}
+
+/* Git date. The revision line under the article is a caption. */
+.md-source-file {
+  color: var(--kd-fg-light);
+}
