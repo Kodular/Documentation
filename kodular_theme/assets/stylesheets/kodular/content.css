@@ -68,8 +68,10 @@ article.md-typeset {
   border-radius: 0.2rem;
 }
 
-/* Tables. The wrapper the theme script adds is one outlined box that scrolls sideways; the
- * table fills it flush, headers are purple and the first column carries the selected tint. */
+/* Tables. The wrapper the theme script adds is one outlined box that scrolls sideways, the
+ * table fills it to its full width (as on the previous site), headers are purple and the first
+ * column carries the selected tint. The base theme shrinks a table to its content and draws the
+ * border on the table itself; the box is the wrapper here, so the table has to be stretched. */
 .md-typeset__scrollwrap,
 .md-typeset .admonition .md-typeset__scrollwrap,
 .md-typeset details .md-typeset__scrollwrap {
@@ -82,11 +84,16 @@ article.md-typeset {
 .md-typeset__scrollwrap .md-typeset__table,
 .md-typeset .admonition .md-typeset__scrollwrap .md-typeset__table,
 .md-typeset details .md-typeset__scrollwrap .md-typeset__table {
+  display: block;
   padding: 0;
   margin-bottom: 0;
 }
 
-.md-typeset__scrollwrap .md-typeset__table table {
+.md-typeset__scrollwrap .md-typeset__table table:not([class]),
+.md-typeset .admonition .md-typeset__scrollwrap .md-typeset__table table:not([class]),
+.md-typeset details .md-typeset__scrollwrap .md-typeset__table table:not([class]) {
+  display: table;
+  width: 100%;
   border: 0;
   border-radius: 0;
 }
