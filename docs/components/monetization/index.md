@@ -3,5 +3,5 @@ icon: material-outlined/monetization_on
 ---
 # Overview <small>of Monetization</small>
 
-* [Monetization > General](general/index.md)
-* [Monetization > Advertising](advertising/index.md)
+* [:material-outlined-shopping_cart: Monetization > General](general/index.md)
+* [:material-outlined-branding_watermark: Monetization > Advertising](advertising/index.md)

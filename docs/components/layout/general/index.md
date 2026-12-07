@@ -1,3 +1,6 @@
+---
+icon: material-outlined/dashboard
+---
 # Overview <small>of Layout > General</small>
 
 * [Card View](card-view.md)

@@ -1,3 +1,6 @@
+---
+icon: material-outlined/control_camera
+---
 # Overview <small>of Layout > Navigation</small>
 
 * [Bottom Navigation](bottom-navigation.md)

@@ -5,8 +5,10 @@ https://github.com/google/material-design-icons
 The SVG files next to this notice are unmodified "outlined" icons taken from the npm package
 @material-design-icons/svg 0.14.15 (https://github.com/marella/material-design-icons), which
 republishes Google's icons one file per glyph. They are the icons Kodular Creator shows for its
-palette categories, named as in Creator's ComponentCategory enum, plus "smartphone" for the
-Screen page (the icon Creator uses for phones).
+palette categories and for their sub-categories (Layout's General, Listviews, Navigation and
+Views; Monetization's General and Advertising; LEGO MINDSTORMS' EV3 and NXT), named as in
+Creator's ComponentCategory enum, plus "smartphone" for the Screen page (the icon Creator uses
+for phones).
 
 Licensed under the Apache License, Version 2.0. The full license text follows.
 
