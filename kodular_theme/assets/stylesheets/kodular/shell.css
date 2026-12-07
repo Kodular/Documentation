@@ -39,6 +39,10 @@
 }
 
 @media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    padding-bottom: 0; /* the box ends where the scroll area begins: overlapping, their two translucent hairlines add up in dark */
+  }
+
   .md-sidebar--primary .md-sidebar__scrollwrap {
     margin-right: -1px; /* its hairline continues the box's on the same pixel column */
     border-right: 1px solid var(--kd-border);
@@ -128,6 +132,7 @@
  * captions, and every entry carries a transparent 2px bar so the active one does not shift. */
 @media screen and (min-width: 60em) {
   .md-sidebar--secondary {
+    padding-bottom: 0; /* as in the primary sidebar: the box ends where the scroll area begins */
     background-color: var(--kd-bg);
     border-left: 1px solid var(--kd-border);
   }
