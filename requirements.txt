@@ -1,3 +1,4 @@
+ghp-import==2.1.0
 markdown==3.11.4
 pymdown-extensions==13.1.2
 pygments==2.21.0
