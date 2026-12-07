@@ -45,7 +45,13 @@
   }
 }
 
-/* Navigation. Creator's palette rows: 36px rows with a 4px radius. Every link carries a
+/* Content. The columns start right under the tab row, with only their own padding in between. */
+.md-main__inner {
+  margin-top: 0;
+}
+
+/* Navigation. Rows with a 4px radius: the base theme's height in the sidebar, touching each
+ * other; 36px in the drawer, where they are touch targets. Every link carries a
  * transparent 1px border so the selected state does not shift anything; the current page is
  * Creator's selected item. Section labels are captions. The page's own table of contents is
  * also nested inside the active navigation item, so the selected-item look stops at the
@@ -55,6 +61,24 @@
   align-items: center;
   border: 1px solid transparent;
   border-radius: 0.2rem;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__link {
+    min-height: 1.6rem;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .md-nav--primary .md-nav__list {
+    row-gap: 0; /* the base theme's 4px between rows is what made the list airy */
+  }
+}
+
+/* A category row's wrapper (title link plus arrow) gets neither, so it is not taller than its links. */
+.md-nav--primary .md-nav__container {
+  min-height: 0;
+  border: 0;
 }
 
 .md-nav--primary .md-nav__link[href]:hover:not(.md-nav__link--active),
