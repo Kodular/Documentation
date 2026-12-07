@@ -388,7 +388,6 @@ toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
 
 [project.extra]
-adsense = "ca-pub-9439286719204795"
 consent = false
 generator = false
 polyfills = [

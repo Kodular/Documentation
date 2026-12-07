@@ -8,7 +8,6 @@
 The documentation source for [Kodular](https://www.kodular.io) lives is here.
 
 The documentation is built with Zensical, themed after Kodular Creator from `kodular_theme/`.
-`kodular_theme/partials/nav.html` is a copy of a Zensical UI partial; re-sync it whenever `zensical-ui` changes it.
 
 ## Setting up
 1. Zensical needs Python 3.11 or newer. Install the dependencies using `pip`, ideally into a virtual environment (`python -m venv .venv`):

@@ -3,26 +3,6 @@
  * Colors come from tokens.css; this file holds no color literals.
  */
 
-/* Navigation guard.
- * The AdSense library writes `height: 0px` on the ancestors of an ad it hides, and `height: auto !important`
- * on the layout containers. The base theme sizes the navigation's scroll area with `height` alone, so without
- * floors the whole navigation disappears on pages whose ad is below the fold. Floors are left untouched.
- * For the same reason nothing in this theme sets `height` on .md-sidebar, .md-main__inner, .md-main
- * or .md-container. */
-.md-sidebar--primary .md-sidebar__scrollwrap {
-  min-height: calc(100vh - 8.5rem);
-}
-
-@media screen and (max-width: 76.234375em) {
-  .md-sidebar--primary {
-    min-height: calc(100% - 0.8rem);
-  }
-
-  .md-sidebar--primary .md-sidebar__scrollwrap {
-    min-height: 60vh;
-  }
-}
-
 /* Header. A solid bar with a hairline underneath, no backdrop blur; the site name and the
  * icon buttons take the link color in light and the text color in dark. */
 .md-header {
@@ -154,11 +134,6 @@
   color: var(--kd-fg-light);
   font-size: 0.65rem;
   font-weight: 500;
-}
-
-/* Sidebar ad slot. Aligned with the navigation list, nothing else. */
-.md-nav--primary > ins.adsbygoogle {
-  margin: 1rem 0.2rem;
 }
 
 /* Table of contents. A panel with a hairline on its left; the title and the entries are
