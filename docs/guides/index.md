@@ -55,7 +55,7 @@ Like how a car has various parts, an app is constructed using various _Component
 Like the parts of the Car, some of these _Components_ are visible to the user of the app and they interact with 
 it, while some of the _components_ don't interact directly with the user.
 The _behaviour_ or the purpose of these _components_ are configured using the _Blocks_.
-The "how to perform the function of a component" part is configured by using the **_Blocks_ **.
+The "how to perform the function of a component" part is configured by using the **_Blocks_**.
 
 
 ## Types of Components
