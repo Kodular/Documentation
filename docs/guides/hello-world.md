@@ -19,10 +19,10 @@ In this tutorial, you will learn to create your first app with Kodular.
 Click `Next`.
 The _project_ will be created and you will be taken to the <span class="keyword">Designer</span> page of your project.
 
-5. For testing your app while developing,  please see [Live Development](/live-development).
+5. For testing your app while developing,  please see [Live Development](live-development/index.md).
 
 !!! tip
-    At this point, we recommend going through the [Understanding Kodular](/guides/) page to get an overview of
+    At this point, we recommend going through the [Understanding Kodular](./index.md) page to get an overview of
     developing apps in Kodular.
 
 ## The User Interface of Kodular Creator
@@ -30,7 +30,7 @@ The _project_ will be created and you will be taken to the <span class="keyword"
 First, let us walk thorough the Designer UI of Kodular Creator.
 <br><br><br>
 <div class="browser-mockup">
-  <img src="/assets/images/other/designer-tagged-with-numbers.jpg" />
+  <img src="../../assets/images/other/designer-tagged-with-numbers.jpg" />
 </div>
 <br><br><br>
 The above shown screen is called **_Designer_**.  
@@ -53,7 +53,7 @@ Below the _Viewer_, the <span class="keyword">Non-visible Components Panel</span
 ## Building the app
 
 
-Now that we are familiar with the interface, we can get to work and create a simple app, with a _[Button](/components/user-interface/button)_ which shows the text "Hello World".
+Now that we are familiar with the interface, we can get to work and create a simple app, with a _[Button](../components/user-interface/button.md)_ which shows the text "Hello World".
 
 **Step 1**  Find the _Button_ component from the _Palette_ under the _User Interface_ category. Click on it, and drag it onto the _Viewer_, while keeping the mouse button clicked down. This is how you add a component to
 the project.
