@@ -187,10 +187,11 @@ article.md-typeset {
   stroke-width: 2;
 }
 
-/* Admonitions. Creator's dialog card: panel background with no tint, a hairline, a 4px
- * family bar on the left and the type icon in the family color. The base theme draws one
- * hue per type, identical for light and dark; these selectors replace all of it, and the
- * icon masks (the per-type drawing) are left to the base theme. */
+/* Admonitions. Creator's dialog card: panel background with no tint, a uniform hairline,
+ * the type icon in the family color and, on a collapsible one, the family color on the
+ * chevron — the box itself carries no accent bar. The base theme draws one hue per type,
+ * identical for light and dark; these selectors replace all of it, and the icon masks
+ * (the per-type drawing) are left to the base theme. */
 .md-typeset .admonition.note,
 .md-typeset details.note,
 .md-typeset .admonition.abstract,
@@ -229,24 +230,8 @@ article.md-typeset {
   font-weight: 500;
 }
 
-/* Neutral family: note, abstract, info, question, example, quote, bug. */
-.md-typeset .admonition.note,
-.md-typeset details.note,
-.md-typeset .admonition.abstract,
-.md-typeset details.abstract,
-.md-typeset .admonition.info,
-.md-typeset details.info,
-.md-typeset .admonition.question,
-.md-typeset details.question,
-.md-typeset .admonition.example,
-.md-typeset details.example,
-.md-typeset .admonition.quote,
-.md-typeset details.quote,
-.md-typeset .admonition.bug,
-.md-typeset details.bug {
-  border-left: 4px solid var(--kd-adm-neutral);
-}
-
+/* Neutral family: note, abstract, info, question, example, quote, bug. The family color
+ * sits on the type icon and, on a collapsible one, the chevron — never on the box. */
 .md-typeset .note > .admonition-title:before,
 .md-typeset .note > summary:before,
 .md-typeset .abstract > .admonition-title:before,
@@ -282,13 +267,6 @@ article.md-typeset {
 }
 
 /* Success family: tip, success. */
-.md-typeset .admonition.tip,
-.md-typeset details.tip,
-.md-typeset .admonition.success,
-.md-typeset details.success {
-  border-left: 4px solid var(--kd-adm-success);
-}
-
 .md-typeset .tip > .admonition-title:before,
 .md-typeset .tip > summary:before,
 .md-typeset .success > .admonition-title:before,
@@ -304,13 +282,6 @@ article.md-typeset {
 }
 
 /* Warning family: warning, caution. */
-.md-typeset .admonition.warning,
-.md-typeset details.warning,
-.md-typeset .admonition.caution,
-.md-typeset details.caution {
-  border-left: 4px solid var(--kd-adm-warning);
-}
-
 .md-typeset .warning > .admonition-title:before,
 .md-typeset .warning > summary:before,
 .md-typeset .caution > .admonition-title:before,
@@ -326,13 +297,6 @@ article.md-typeset {
 }
 
 /* Danger family: danger, failure. */
-.md-typeset .admonition.danger,
-.md-typeset details.danger,
-.md-typeset .admonition.failure,
-.md-typeset details.failure {
-  border-left: 4px solid var(--kd-adm-danger);
-}
-
 .md-typeset .danger > .admonition-title:before,
 .md-typeset .danger > summary:before,
 .md-typeset .failure > .admonition-title:before,
