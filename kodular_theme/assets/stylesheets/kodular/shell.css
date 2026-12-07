@@ -23,61 +23,11 @@
   font-weight: 500;
 }
 
-/* Tabs. Creator's toolbar buttons: outlined boxes on the same kind of bar as the header;
- * the active tab is the selected one, filled. The base theme's underline on the active item
- * is removed. */
+/* Tabs. The base theme's own text tabs with the underline, on the same kind of bar as the header. */
 .md-tabs {
   background-color: var(--kd-bg-bar);
   border-bottom: 1px solid var(--kd-border);
-  box-shadow: none;
-}
-
-/* The toolbar buttons sit close together, as in Creator. */
-.md-tabs__item {
-  padding-left: 0.2rem;
-  padding-right: 0.2rem;
-}
-
-.md-tabs__item--active {
-  border-bottom: 0;
-}
-
-.md-tabs__link {
-  height: 1.8rem;
-  align-items: center;
-  padding: 0 0.7rem;
-  margin-top: 0.3rem;
-  margin-bottom: 0.3rem;
-  font-weight: 500;
-  color: var(--kd-link);
-  border: 1px solid var(--kd-border);
-  border-radius: 0.2rem;
-  opacity: 1;
-}
-
-@media screen {
-  [data-md-color-scheme="slate"] .md-tabs__link {
-    color: var(--kd-fg);
-  }
-
-  [data-md-color-scheme="slate"] .md-tabs__link:hover,
-  [data-md-color-scheme="slate"] .md-tabs__link:focus {
-    color: var(--kd-fg);
-  }
-}
-
-.md-tabs__link:hover,
-.md-tabs__link:focus {
-  color: var(--kd-link);
-  background-color: var(--kd-bg-hover);
-  border-color: var(--kd-primary);
-  opacity: 1;
-}
-
-.md-tabs__item--active .md-tabs__link {
-  color: var(--kd-tab-active-fg);
-  background-color: var(--kd-tab-active-bg);
-  border-color: var(--kd-tab-active-border);
+  box-shadow: none; /* its top line would double the header's hairline */
 }
 
 /* Columns. Outside the grid the canvas shows; the three columns sit on one outlined panel. */

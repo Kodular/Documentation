@@ -105,9 +105,6 @@
   --kd-accent-border: rgba(255, 64, 129, 0.61);
   --kd-column-tint: rgba(207, 196, 242, 0.35);
   --kd-mockup-bar: rgba(230, 230, 230, 0.7);
-  --kd-tab-active-bg: #4527a0;
-  --kd-tab-active-fg: #ffffff;
-  --kd-tab-active-border: #4527a0;
   --kd-nav-active-bg: #cfc4f2;
   --kd-nav-active-fg: #111111;
   --kd-nav-active-border: #4527a0;
@@ -186,9 +183,6 @@
     --kd-accent-border: rgba(255, 64, 129, 0.61);
     --kd-column-tint: rgba(33, 24, 60, 0.25);
     --kd-mockup-bar: rgba(230, 230, 230, 0.7);
-    --kd-tab-active-bg: #21183c;
-    --kd-tab-active-fg: #ffffff;
-    --kd-tab-active-border: #9575cd;
     --kd-nav-active-bg: #21183c;
     --kd-nav-active-fg: #ffffff;
     --kd-nav-active-border: #9575cd;
