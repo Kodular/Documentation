@@ -357,9 +357,10 @@ nav = [
 
 [project.theme]
 name = "material"
-custom_dir = "makeroid_theme/"
+custom_dir = "kodular_theme/"
 variant = "modern"
 language = "en"
+font = false
 features = [
   "content.tabs.link",
   "navigation.indexes",
@@ -373,22 +374,20 @@ favicon = "assets/favicon.ico"
 [project.theme.icon]
 repo = "fontawesome/brands/github"
 
-[project.theme.font]
-text = "Roboto"
-code = "Roboto Mono"
-
 [[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
 scheme = "default"
-primary = "white"
-accent = "pink"
-toggle.icon = "material/weather-sunny"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
 toggle.name = "Switch to dark mode"
 
 [[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
 scheme = "slate"
-primary = "black"
-accent = "pink"
-toggle.icon = "material/weather-night"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
 
 [project.extra]

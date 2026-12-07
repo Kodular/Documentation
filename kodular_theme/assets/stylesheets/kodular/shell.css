@@ -1,0 +1,24 @@
+/*
+ * Kodular Docs theme: page shell. Header, tabs, sidebars, navigation, table of contents, footer, overlays.
+ * Colors come from tokens.css; this file holds no color literals.
+ */
+
+/* Navigation guard.
+ * The AdSense library writes `height: 0px` on the ancestors of an ad it hides, and `height: auto !important`
+ * on the layout containers. The base theme sizes the navigation's scroll area with `height` alone, so without
+ * floors the whole navigation disappears on pages whose ad is below the fold. Floors are left untouched.
+ * For the same reason nothing in this theme sets `height` on .md-sidebar, .md-main__inner, .md-main
+ * or .md-container. */
+.md-sidebar--primary .md-sidebar__scrollwrap {
+  min-height: 50vh;
+}
+
+@media screen and (max-width: 76.234em) {
+  .md-sidebar--primary {
+    min-height: calc(100% - 0.8rem);
+  }
+
+  .md-sidebar--primary .md-sidebar__scrollwrap {
+    min-height: 60vh;
+  }
+}

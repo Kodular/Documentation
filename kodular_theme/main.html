@@ -1,0 +1,25 @@
+{#
+  Kodular Docs theme. Only blocks are overridden here; everything else comes from Zensical's base theme.
+  partials/nav.html is a copy of the built-in partial plus the sidebar ad slot.
+#}
+{% extends "base.html" %}
+
+{% block styles %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'assets/stylesheets/kodular/tokens.css' | url }}">
+  <link rel="stylesheet" href="{{ 'assets/stylesheets/kodular/shell.css' | url }}">
+  <link rel="stylesheet" href="{{ 'assets/stylesheets/kodular/content.css' | url }}">
+{% endblock %}
+
+{% block extrahead %}
+  {% set adsense = config.extra.adsense %}
+  {% if adsense %}
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({
+        google_ad_client: "{{ adsense }}",
+        enable_page_level_ads: true
+      });
+    </script>
+  {% endif %}
+{% endblock %}
