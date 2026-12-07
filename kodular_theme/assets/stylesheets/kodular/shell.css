@@ -10,7 +10,7 @@
  * For the same reason nothing in this theme sets `height` on .md-sidebar, .md-main__inner, .md-main
  * or .md-container. */
 .md-sidebar--primary .md-sidebar__scrollwrap {
-  min-height: 50vh;
+  min-height: calc(100vh - 8.5rem);
 }
 
 @media screen and (max-width: 76.234em) {
@@ -20,5 +20,266 @@
 
   .md-sidebar--primary .md-sidebar__scrollwrap {
     min-height: 60vh;
+  }
+}
+
+/* Header. A solid bar with a hairline underneath, no backdrop blur; the site name and the
+ * icon buttons take the link color in light and the text color in dark. */
+.md-header {
+  color: var(--kd-link);
+  background-color: var(--kd-bg-bar);
+  border-bottom: 1px solid var(--kd-border);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+[data-md-color-scheme="slate"] .md-header {
+  color: var(--kd-fg);
+}
+
+.md-header__topic:first-child {
+  font-weight: 500;
+}
+
+/* Tabs. Creator's toolbar buttons: outlined boxes on the same kind of bar as the header;
+ * the active tab is the selected one, filled. The base theme's underline on the active item
+ * is removed. */
+.md-tabs {
+  background-color: var(--kd-bg-bar);
+  border-bottom: 1px solid var(--kd-border);
+  box-shadow: none;
+}
+
+.md-tabs__item--active {
+  border-bottom: 0;
+  border-color: var(--kd-tab-active-border);
+}
+
+.md-tabs__link {
+  height: 1.8rem;
+  align-items: center;
+  padding: 0 0.7rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+  color: var(--kd-link);
+  border: 1px solid var(--kd-border);
+  border-radius: 0.2rem;
+  opacity: 1;
+}
+
+[data-md-color-scheme="slate"] .md-tabs__link {
+  color: var(--kd-fg);
+}
+
+.md-tabs__link:hover,
+.md-tabs__link:focus {
+  color: var(--kd-link);
+  background-color: var(--kd-bg-hover);
+  border-color: var(--kd-primary);
+  opacity: 1;
+}
+
+[data-md-color-scheme="slate"] .md-tabs__link:hover,
+[data-md-color-scheme="slate"] .md-tabs__link:focus {
+  color: var(--kd-fg);
+}
+
+.md-tabs__item--active .md-tabs__link {
+  color: var(--kd-tab-active-fg);
+  background-color: var(--kd-tab-active-bg);
+  border-color: var(--kd-tab-active-border);
+}
+
+/* Columns. Outside the grid the canvas shows; the three columns sit on one outlined panel. */
+.md-main {
+  background-color: var(--kd-bg-canvas);
+}
+
+.md-main__inner {
+  background-color: var(--kd-bg);
+  border-left: 1px solid var(--kd-border);
+  border-right: 1px solid var(--kd-border);
+}
+
+/* Primary sidebar. A panel with a hairline on its right. The base theme leaves the sidebar
+ * box itself without a height and sizes the scroll area instead, so the scroll area carries
+ * the hairline that has to run the full column. */
+.md-sidebar--primary {
+  background-color: var(--kd-bg);
+  border-right: 1px solid var(--kd-border);
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary .md-sidebar__scrollwrap {
+    border-right: 1px solid var(--kd-border);
+  }
+}
+
+/* Navigation. Creator's palette rows: 36px rows with a 4px radius. Every link carries a
+ * transparent 1px border so the selected state does not shift anything; the current page is
+ * Creator's selected item. Section labels are captions. The page's own table of contents is
+ * also nested inside the active navigation item, so the selected-item look stops at the
+ * navigation's own links and the entry keeps the table-of-contents look below. */
+.md-nav--primary .md-nav__link {
+  min-height: 1.8rem;
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 0.2rem;
+}
+
+.md-nav--primary .md-nav__link[href]:hover:not(.md-nav__link--active),
+.md-nav--primary .md-nav__link[href]:focus:not(.md-nav__link--active),
+.md-nav--primary .md-nav__link[for]:hover:not(.md-nav__link--active),
+.md-nav--primary .md-nav__link[for]:focus:not(.md-nav__link--active) {
+  background-color: var(--kd-bg-hover);
+}
+
+.md-nav--primary .md-nav__item .md-nav__link--active:not(.md-nav--secondary .md-nav__link--active) {
+  color: var(--kd-nav-active-fg);
+  background-color: var(--kd-nav-active-bg);
+  border-color: var(--kd-nav-active-border);
+}
+
+.md-nav--primary .md-nav__item--section .md-nav__container > a.md-nav__link {
+  color: var(--kd-fg-light);
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+/* Sidebar ad slot. Aligned with the navigation list, nothing else. */
+.md-nav--primary > ins.adsbygoogle {
+  margin: 1rem 0.2rem;
+}
+
+/* Table of contents. A panel with a hairline on its left; the title and the entries are
+ * captions, and every entry carries a transparent 2px bar so the active one does not shift. */
+@media screen and (min-width: 60em) {
+  .md-sidebar--secondary {
+    background-color: var(--kd-bg);
+    border-left: 1px solid var(--kd-border);
+  }
+
+  .md-sidebar--secondary .md-sidebar__scrollwrap {
+    border-left: 1px solid var(--kd-border);
+  }
+}
+
+.md-sidebar--secondary .md-nav__title {
+  color: var(--kd-fg-light);
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+.md-nav--secondary .md-nav__link {
+  color: var(--kd-fg-light);
+  font-size: 0.65rem;
+  border-left: 2px solid transparent;
+}
+
+.md-nav--secondary .md-nav__link--active {
+  color: var(--kd-link);
+  border-left-color: var(--kd-primary);
+}
+
+/* Search field. Creator's outlined text field on the header bar; the overlay it opens is a
+ * Shadow DOM and takes only the color tokens. */
+.md-search__button {
+  height: 1.8rem;
+  background-color: var(--kd-bg-bar);
+  border: 1px solid var(--kd-border-strong);
+  border-radius: 0.2rem;
+}
+
+.md-search__button:before,
+.md-search__button:after {
+  top: 0.4rem;
+}
+
+.md-search__button:hover,
+.md-search__button:focus {
+  background-color: var(--kd-bg-hover);
+}
+
+/* Footer. A panel with a hairline on top; the copyright line is already a caption, and the
+ * social icons take the link color on hover. */
+.md-footer-meta {
+  background-color: var(--kd-bg);
+  border-top: 1px solid var(--kd-border);
+}
+
+.md-social__link:hover,
+.md-social__link:focus {
+  color: var(--kd-link);
+}
+
+/* Overlays. Drawer, dialog and the floating table-of-contents button: panel background,
+ * hairline, 4px radius (8px for the drawer) and the base theme's mid shadow. */
+.md-dialog {
+  background-color: var(--kd-bg);
+  border: 1px solid var(--kd-border);
+  border-radius: 0.2rem;
+  box-shadow: var(--md-shadow-z2);
+}
+
+.md-dialog__inner {
+  color: var(--kd-fg);
+}
+
+@media screen and (max-width: 76.234375em) {
+  .md-sidebar--primary {
+    border: 1px solid var(--kd-border);
+    border-radius: 0.4rem;
+    box-shadow: var(--md-shadow-z2);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .md-nav .md-nav__title[for="__drawer"] {
+    border-bottom: 1px solid var(--kd-border);
+  }
+}
+
+@media screen and (max-width: 59.984375em) {
+  .md-sidebar--secondary .md-sidebar-button {
+    color: var(--kd-fg-light);
+    background-color: var(--kd-bg);
+    border: 1px solid var(--kd-border);
+    border-radius: 0.2rem;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .md-sidebar--secondary .md-sidebar-button:focus,
+  .md-sidebar--secondary .md-sidebar-button:hover {
+    color: var(--kd-fg-light);
+    background-color: var(--kd-bg-hover);
+  }
+
+  .md-sidebar--secondary .md-sidebar__inner {
+    border: 1px solid var(--kd-border);
+    border-radius: 0.2rem;
+  }
+}
+
+/* Focus. A visible ring in the primary color, keyboard only. */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--kd-primary);
+  outline-offset: 0.1rem;
+}
+
+/* Reduced motion. No transitions on the shell's moving parts. */
+@media (prefers-reduced-motion: reduce) {
+  .md-header__button,
+  .md-search__button,
+  .md-tabs__link,
+  .md-nav__link,
+  .md-sidebar--primary,
+  .md-sidebar--secondary .md-sidebar-button,
+  .md-sidebar--secondary .md-sidebar__inner,
+  .md-dialog,
+  .md-overlay {
+    transition: none;
   }
 }
