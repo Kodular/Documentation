@@ -40,6 +40,7 @@
 
 @media screen and (min-width: 76.25em) {
   .md-sidebar--primary .md-sidebar__scrollwrap {
+    margin-right: -1px; /* its hairline continues the box's on the same pixel column */
     border-right: 1px solid var(--kd-border);
   }
 }
@@ -84,6 +85,7 @@
   }
 
   .md-sidebar--secondary .md-sidebar__scrollwrap {
+    margin-left: -1px; /* its hairline continues the box's on the same pixel column */
     border-left: 1px solid var(--kd-border);
   }
 }
@@ -98,6 +100,10 @@
   color: var(--kd-fg-light);
   font-size: 0.65rem;
   border-left: 2px solid transparent;
+}
+
+.md-sidebar--secondary .md-nav__link {
+  border-radius: 0; /* with the base theme's rounded corners the 2px bar would curve */
 }
 
 .md-nav--secondary .md-nav__link--active {
