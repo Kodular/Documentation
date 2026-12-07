@@ -12,9 +12,8 @@ extra_css = [
   "assets/css/extra.css",
 ]
 extra_javascript = [
-  "https://code.jquery.com/jquery-3.3.1.min.js",
-  "assets/js/extra.js",
   "assets/js/blockly_compressed.js",
+  "assets/js/extra.js",
 ]
 nav = [
   { "Home" = [
