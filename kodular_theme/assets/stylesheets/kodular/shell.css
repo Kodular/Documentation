@@ -81,6 +81,29 @@
   border: 0;
 }
 
+/* Category icons, the ones Kodular Creator shows, sit in the row's left padding: inline after the
+ * padding they pushed the names to the right of the name's own entries and wrapped the three
+ * longest. The row reaches the column's edge, so the icon keeps clear of the highlighted row's
+ * border. */
+.md-nav--primary .md-nav__link:has(> svg) {
+  gap: 0.2rem; /* tight, so the icon keeps its distance from the row's edge without moving the name past its entries */
+  padding-left: 0.25rem;
+}
+
+.md-nav--primary .md-nav__link:has(> svg),
+.md-nav--primary .md-nav__container:has(a > svg) {
+  margin-left: 0;
+}
+
+.md-nav--primary .md-nav__link > svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.md-nav--primary .md-nav__container > :first-child {
+  padding-right: 0.4rem; /* the arrow follows anyway */
+}
+
 .md-nav--primary .md-nav__link[href]:hover:not(.md-nav__link--active),
 .md-nav--primary .md-nav__link[href]:focus:not(.md-nav__link--active),
 .md-nav--primary .md-nav__link[for]:hover:not(.md-nav__link--active),
@@ -94,7 +117,8 @@
   border-color: var(--kd-nav-active-border);
 }
 
-.md-nav--primary .md-nav__item--section .md-nav__container > a.md-nav__link {
+.md-nav--primary .md-nav__item--section .md-nav__container > a.md-nav__link,
+.md-nav--primary .md-nav__item--section > nav > ul > li > a.md-nav__link:has(> svg) { /* a page among the categories, as Screen: a label too, so its icon matches the others */
   color: var(--kd-fg-light);
   font-size: 0.65rem;
   font-weight: 500;
@@ -189,6 +213,10 @@
 
   .md-nav .md-nav__title[for="__drawer"] {
     border-bottom: 1px solid var(--kd-border);
+  }
+
+  .md-nav--primary .md-nav__container > :first-child {
+    padding-right: 0.2rem; /* with the drawer's scrollbar there is 1px too little for the longest name */
   }
 }
 

@@ -1,3 +1,6 @@
+---
+icon: material-outlined/camera
+---
 # Overview <small>of Media</small>
 
 * [Audio Picker](audio-picker.md)

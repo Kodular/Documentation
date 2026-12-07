@@ -1,3 +1,6 @@
+---
+icon: material-outlined/supervised_user_circle
+---
 # Overview <small>of Social</small>
 
 * [Contact Picker](contact-picker.md)

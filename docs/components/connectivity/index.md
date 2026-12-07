@@ -1,3 +1,6 @@
+---
+icon: material-outlined/rss_feed
+---
 # Overview <small>of Connectivity</small>
 
 * [Activity Starter](activity-starter.md)

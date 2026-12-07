@@ -50,6 +50,17 @@ article.md-typeset {
   text-decoration: underline;
 }
 
+/* Lists whose entries carry icons, as the component categories on the overview page: the icon is
+ * the bullet, and it keeps a little air from the name. */
+.md-typeset ul:has(.twemoji) {
+  padding-left: 0;
+  list-style: none;
+}
+
+.md-typeset li .twemoji {
+  margin-right: 0.3em;
+}
+
 /* Code. Inline code and code blocks sit on the workspace color, framed by a hairline. */
 .md-typeset code {
   font-size: 0.85em;

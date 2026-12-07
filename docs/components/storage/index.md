@@ -1,3 +1,6 @@
+---
+icon: material-outlined/file_copy
+---
 # Overview <small>of Storage</small>
 
 * [Cloudinary](cloudinary.md)

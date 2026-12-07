@@ -1,3 +1,6 @@
+---
+icon: material/google
+---
 # Overview <small>of Google</small>
 
 * [Cloud Firestore](cloud-firestore.md)

@@ -430,6 +430,7 @@ pymdownx.critic = {}
 pymdownx.details = {}
 pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
 pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.options.custom_icons = ["kodular_theme/.icons"]
 pymdownx.inlinehilite = {}
 pymdownx.keys = {}
 pymdownx.mark = {}
