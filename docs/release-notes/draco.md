@@ -630,11 +630,11 @@ _If you change the locale and leave Kodular, next time you visit, your language 
 
 - **Package** component
 	- `Version Code From`: returns the version code of an app
-[\*\*Package Component In Kodular Creator\*\*](https://community.kodular.io/t/package-component-in-kodular-component/23065)
+[**Package Component In Kodular Creator**](https://community.kodular.io/t/package-component-in-kodular-component/23065)
 ![image|305x63](https://cdn.community.kodular.io/original/3X/5/8/58e574a460548d2307facc4227a5dd6f340fd38c.png)
 &nbsp;
 	- `Version Name From`: returns the version name of an app
-[\*\*Package Component In Kodular Creator\*\*](https://community.kodular.io/t/package-component-in-kodular-component/23065)
+[**Package Component In Kodular Creator**](https://community.kodular.io/t/package-component-in-kodular-component/23065)
 ![image|311x63](https://cdn.community.kodular.io/original/3X/0/1/011e6399a1bb103444950067b021d8644a7693f0.png)
 
 - **Custom Tabs** component

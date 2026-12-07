@@ -61,7 +61,7 @@
 *We took back the App Inventor interface, with the ability to hide any of those*
 	* **Removed *Non-Visible Components* panel** below phone's mock
 *This has been deprecated in favour of the next feature*
-	* You can now click on *All Components* to **switch to *Visible Components* or to *Non-Visible Components* **
+	* You can now click on *All Components* to **switch to *Visible Components* or to *Non-Visible Components***
 	* **New Colour Picker**
 *It has a bunch of default colors plus a HSV color selector*
 	* **Added Project Colours**
