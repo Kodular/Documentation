@@ -176,8 +176,9 @@
   mask: var(--kd-icon-external) no-repeat center / contain;
 }
 
-.md-nav__link[href^="http"] .md-ellipsis::after {
-  vertical-align: middle; /* on the baseline the arrow rides above its name */
+.md-nav__link[href^="http"] .md-ellipsis {
+  display: flex; /* a row, as a tab is, so the arrow is centred on the whole line of its name */
+  align-items: center;
 }
 
 .md-tabs__link[href^="http"] {
