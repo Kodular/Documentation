@@ -129,13 +129,13 @@ article.md-typeset {
   color: var(--kd-chip-on-dark);
 }
 
+/* The light fills take dark text. The orange keeps white, as Creator labels its orange blocks. */
 .chip-rw,
 .chip-unknown,
 .chip-list,
 .chip-color,
 .chip-boolean,
-.chip-component,
-.chip-any {
+.chip-component {
   color: var(--kd-chip-on-light);
 }
 
