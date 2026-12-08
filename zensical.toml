@@ -29,6 +29,7 @@ nav = [
           { "Andromeda" = "release-notes/andromeda.md" },
         ] },
       { "Terms of Service" = "https://policies.kodular.io/terms/" },
+      { "Privacy Policy" = "https://policies.kodular.io/privacy/" },
     ] },
   { "Guides" = [
       { "Understanding Kodular" = "guides/index.md" },
