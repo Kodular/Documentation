@@ -205,11 +205,43 @@
   border-left-color: var(--kd-primary);
 }
 
-/* Search field. The base theme's own filled field on the header bar; the overlay it opens is a
- * Shadow DOM and takes only the color tokens. */
-.md-search__button:hover,
-.md-search__button:focus {
-  background-color: var(--kd-search-hover);
+/* Search field. An input as Kodular Creator draws them: a hairline outline, no fill, the prompt
+ * as a caption. Its icon, prompt and shortcut are laid out in one centred row. The overlay it
+ * opens is a Shadow DOM and takes only the color tokens. */
+.md-search .md-search__button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 1.4rem;
+  padding: 0 0.3rem 0 0.5rem;
+  color: var(--kd-fg-light);
+  background-color: transparent;
+  border: 1px solid var(--kd-border);
+  border-radius: 0.2rem;
+}
+
+.md-search .md-search__button::before,
+.md-search .md-search__button::after {
+  position: static;
+}
+
+.md-search .md-search__button::before {
+  background-color: currentColor;
+}
+
+.md-search .md-search__button::after {
+  margin-left: auto;
+  padding: 0 0.2rem;
+  line-height: 1.1rem;
+  background: transparent; /* the base theme's badge is cut out for its grey fill */
+  border: 1px solid var(--kd-border);
+  border-radius: 0.1rem;
+}
+
+.md-search .md-search__button:hover,
+.md-search .md-search__button:focus {
+  color: var(--kd-fg);
+  background-color: transparent;
 }
 
 /* Footer. A panel with a hairline on top; the copyright line is already a caption, and the

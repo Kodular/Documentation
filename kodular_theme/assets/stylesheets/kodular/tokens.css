@@ -68,7 +68,6 @@
   --kd-bg: #ffffff;
   --kd-bg-bar: #ffffff;
   --kd-bg-hover: #eeeeee;
-  --kd-search-hover: rgba(0, 0, 0, 0.26); /* a stronger tint of the search field's fill, which is the faintest foreground tint */
   --kd-bg-selected: #cfc4f2;
   --kd-border: #dddddd;
   --kd-danger: #cc0000;
@@ -143,7 +142,6 @@
     --kd-bg: #111111;
     --kd-bg-bar: #222222;
     --kd-bg-hover: #222222;
-    --kd-search-hover: rgba(255, 255, 255, 0.26);
     --kd-bg-selected: #21183c;
     --kd-border: rgba(255, 255, 255, 0.2);
     --kd-danger: #ff7a7a;
