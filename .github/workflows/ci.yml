@@ -7,6 +7,9 @@ on:
   pull_request:
     branches: [ master ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Build
@@ -36,15 +39,28 @@ jobs:
     - name: Build docs
       run: zensical build --clean --strict
 
-    - name: Deploy docs
+    - name: Upload docs
       if: github.event_name != 'pull_request'
-      env:
-        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        REPO_SLUG: ${{ github.repository }}
-      run: |
-        git config user.name "Kodular Bot"
-        git config user.email "github@kodular.io"
-        git remote add gh-token "https://KodularCreator:$GH_TOKEN@github.com/$REPO_SLUG.git"
-        git fetch gh-token && git fetch gh-token gh-pages:gh-pages
-        echo "previous gh-pages commit: $(git rev-parse gh-pages)"
-        ghp-import -n -p -b gh-pages -r gh-token -m "Deployed ${GITHUB_SHA} with Zensical version: $(zensical --version)" site/
+      uses: actions/upload-pages-artifact@v5
+      with:
+        path: site
+
+  deploy:
+    name: Deploy
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+
+    - name: Set up Pages
+      uses: actions/configure-pages@v6
+
+    - name: Deploy docs
+      id: deployment
+      uses: actions/deploy-pages@v5
