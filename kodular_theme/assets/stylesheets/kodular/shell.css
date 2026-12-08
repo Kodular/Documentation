@@ -24,15 +24,21 @@
 }
 
 /* Title. The base theme swaps the site name for the page's title once the page is scrolled; the
- * theme's script lays a link over each of them, leading back to the top. Only the title on
- * screen keeps its link in the tab order. */
-.kd-top-link {
+ * theme's script lays a button over each of them that brings the page back to the top. Only the
+ * title on screen keeps its button in the tab order. */
+.kd-top-button {
   position: absolute;
   inset: 0;
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
 }
 
-.md-header__title:not(.md-header__title--active) .md-header__topic + .md-header__topic > .kd-top-link,
-.md-header__title--active .md-header__topic:first-child > .kd-top-link {
+.md-header__title:not(.md-header__title--active) .md-header__topic + .md-header__topic > .kd-top-button,
+.md-header__title--active .md-header__topic:first-child > .kd-top-button {
   visibility: hidden;
 }
 

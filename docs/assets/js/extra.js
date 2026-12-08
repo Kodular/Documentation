@@ -210,13 +210,18 @@
             renderSingleBlockDiv(allBlockDivs[i]);
         }
 
-        // The header shows the page's title once the page is scrolled: a link over each of its titles leads back to the top
+        // The header shows the page's title once the page is scrolled: a button over each of them brings the
+        // page back to the top, without putting anything in the address
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
         document.querySelectorAll('.md-header__topic').forEach(function (topic) {
-            const link = document.createElement('a');
-            link.href = '#top';
-            link.className = 'kd-top-link';
-            link.setAttribute('aria-label', 'Back to top');
-            topic.appendChild(link);
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'kd-top-button';
+            button.setAttribute('aria-label', 'Back to top');
+            button.addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
+            });
+            topic.appendChild(button);
         });
 
         // The search draws itself in a shadow root that the page's styles cannot reach. Its host, the child of the
