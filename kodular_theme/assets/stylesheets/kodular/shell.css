@@ -210,19 +210,22 @@
   border-left-color: var(--kd-primary);
 }
 
-/* Search field. An input as Kodular Creator draws them: a hairline outline, no fill, the prompt
- * as a caption. Its icon, prompt and shortcut are laid out in one centred row. The overlay it
- * opens is a Shadow DOM and takes only the color tokens. */
+/* Search field. One of Kodular Creator's text fields: 30px with a hairline outline, no fill,
+ * the prompt as a caption. Hovered or focused it takes the field's focus outline, and it shows
+ * a text cursor, as a field does. Its icon, prompt and shortcut are laid out in one centred row.
+ * The overlay it opens is a Shadow DOM and takes only the color tokens. */
 .md-search .md-search__button {
   display: flex;
   align-items: center;
   gap: 0.4rem;
-  height: 1.4rem;
+  height: 1.5rem;
   padding: 0 0.3rem 0 0.5rem;
   color: var(--kd-fg-light);
+  cursor: text;
   background-color: transparent;
   border: 1px solid var(--kd-border);
   border-radius: 0.2rem;
+  transition: border-color 0.2s, color 0.2s;
 }
 
 .md-search .md-search__button::before,
@@ -245,8 +248,9 @@
 
 .md-search .md-search__button:hover,
 .md-search .md-search__button:focus {
-  color: var(--kd-fg);
+  color: var(--kd-fg-light); /* the base theme darkens the prompt here; a field's placeholder does not change */
   background-color: transparent;
+  border-color: var(--kd-primary);
 }
 
 /* Footer. A panel with a hairline on top; the copyright line is already a caption, and the
