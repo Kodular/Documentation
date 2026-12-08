@@ -133,13 +133,18 @@
   background-color: var(--kd-nav-active-bg);
 }
 
-/* A section's own page is a row of two controls, its link and its arrow. Selected, the two are
- * one row: the tint sits on the row and the controls keep no box of their own. */
+/* A section's own page is a row of two controls, its link and its arrow. Selected, hovered or
+ * focused, the two are one row: the tint sits on the row and the controls keep no box of their own. */
 .md-nav--primary .md-nav__container:has(> .md-nav__link--active) {
   background-color: var(--kd-nav-active-bg);
 }
 
-.md-nav--primary .md-nav__item .md-nav__container > .md-nav__link--active:not(.md-nav--secondary .md-nav__link--active) {
+.md-nav--primary .md-nav__container:hover:not(:has(> .md-nav__link--active)),
+.md-nav--primary .md-nav__container:focus-within:not(:has(> .md-nav__link--active)) {
+  background-color: var(--kd-bg-hover);
+}
+
+.md-nav--primary .md-nav__item .md-nav__container > .md-nav__link:is(:hover, :focus, .md-nav__link--active):not(.md-nav--secondary .md-nav__link--active) {
   background-color: transparent;
 }
 
