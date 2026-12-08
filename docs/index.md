@@ -35,4 +35,4 @@ Using the Status Page you can check which services' of Kodular is working or in 
 ## Quick Start
 Watch a quick tutorial below to learn more about developing an app with Kodular.
 
-![YOUTUBE](RR2Qbpq3rNA)
+![type:video](https://www.youtube-nocookie.com/embed/RR2Qbpq3rNA?rel=0)

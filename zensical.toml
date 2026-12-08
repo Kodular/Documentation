@@ -445,6 +445,7 @@ pymdownx.tabbed = {}
 search = {}
 social = {}
 git-revision-date-localized = {}
+mkdocs-video = { css_style = { width = "100%", "aspect-ratio" = "16 / 9" } }
 
 [project.plugins.redirects.redirect_maps]
 "pricing.md" = "https://www.kodular.io/pricing"
