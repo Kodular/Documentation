@@ -209,5 +209,14 @@
         for (let i = 0; i < allBlockDivs.length; i++) {
             renderSingleBlockDiv(allBlockDivs[i]);
         }
+
+        // The header shows the page's title once the page is scrolled: a link over each of its titles leads back to the top
+        document.querySelectorAll('.md-header__topic').forEach(function (topic) {
+            const link = document.createElement('a');
+            link.href = '#top';
+            link.className = 'kd-top-link';
+            link.setAttribute('aria-label', 'Back to top');
+            topic.appendChild(link);
+        });
     });
 })();

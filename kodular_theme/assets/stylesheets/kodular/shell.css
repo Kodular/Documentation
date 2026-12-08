@@ -23,6 +23,19 @@
   font-weight: 500;
 }
 
+/* Title. The base theme swaps the site name for the page's title once the page is scrolled; the
+ * theme's script lays a link over each of them, leading back to the top. Only the title on
+ * screen keeps its link in the tab order. */
+.kd-top-link {
+  position: absolute;
+  inset: 0;
+}
+
+.md-header__title:not(.md-header__title--active) .md-header__topic + .md-header__topic > .kd-top-link,
+.md-header__title--active .md-header__topic:first-child > .kd-top-link {
+  visibility: hidden;
+}
+
 /* Tabs. The base theme's own text tabs with the underline, on the same kind of bar as the header. */
 .md-tabs {
   background-color: var(--kd-bg-bar);
