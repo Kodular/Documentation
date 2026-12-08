@@ -230,5 +230,11 @@
             style.textContent = '@media (max-width: 740px) { button[aria-label="Close search"] > svg { display: none; } button[aria-label="Close search"]::after { content: ""; width: 18px; height: 18px; background-color: rgb(var(--color-foreground)); opacity: 0.5; -webkit-mask: var(--kd-icon-back) no-repeat center / contain; mask: var(--kd-icon-back) no-repeat center / contain; } }';
             search.shadowRoot.appendChild(style);
         }
+
+        // The navigation entries that leave the site open in a new tab
+        document.querySelectorAll('.md-nav__link[href^="http"], .md-tabs__link[href^="http"]').forEach(function (link) {
+            link.target = '_blank';
+            link.rel = 'noopener';
+        });
     });
 })();
