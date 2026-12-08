@@ -57,9 +57,9 @@
 /* Navigation. Rows with a 4px radius: the base theme's height in the sidebar, touching each
  * other; 36px in the drawer, where they are touch targets. Every link carries a
  * transparent 1px border so the selected state does not shift anything; the current page is
- * Creator's selected item. Section labels are captions. The page's own table of contents is
- * also nested inside the active navigation item, so the selected-item look stops at the
- * navigation's own links and the entry keeps the table-of-contents look below. */
+ * Creator's selected tint, with no outline. Section labels are captions. The page's own table
+ * of contents is also nested inside the active navigation item, so the selected-item look stops
+ * at the navigation's own links and the entry keeps the table-of-contents look below. */
 .md-nav--primary .md-nav__link {
   min-height: 1.8rem;
   align-items: center;
@@ -88,7 +88,7 @@
 /* Category icons, the ones Kodular Creator shows, sit in the row's left padding: inline after the
  * padding they pushed the names to the right of the name's own entries and wrapped the three
  * longest. The row reaches the column's edge, so the icon keeps clear of the highlighted row's
- * border. */
+ * edge. */
 .md-nav--primary .md-nav__link:has(> svg) {
   gap: 0.2rem; /* tight, so the icon keeps its distance from the row's edge without moving the name past its entries */
   padding-left: 0.25rem;
@@ -118,7 +118,16 @@
 .md-nav--primary .md-nav__item .md-nav__link--active:not(.md-nav--secondary .md-nav__link--active) {
   color: var(--kd-nav-active-fg);
   background-color: var(--kd-nav-active-bg);
-  border-color: var(--kd-nav-active-border);
+}
+
+/* A section's own page is a row of two controls, its link and its arrow. Selected, the two are
+ * one row: the tint sits on the row and the controls keep no box of their own. */
+.md-nav--primary .md-nav__container:has(> .md-nav__link--active) {
+  background-color: var(--kd-nav-active-bg);
+}
+
+.md-nav--primary .md-nav__item .md-nav__container > .md-nav__link--active:not(.md-nav--secondary .md-nav__link--active) {
+  background-color: transparent;
 }
 
 .md-nav--primary .md-nav__item--section .md-nav__container > a.md-nav__link,

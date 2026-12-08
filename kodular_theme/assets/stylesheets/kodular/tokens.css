@@ -107,7 +107,6 @@
   --kd-mockup-bar: rgba(230, 230, 230, 0.7);
   --kd-nav-active-bg: #cfc4f2;
   --kd-nav-active-fg: #111111;
-  --kd-nav-active-border: #4527a0;
   --kd-adm-neutral: #666666;
   --kd-adm-success: #2e7d32;
   --kd-adm-warning: #a35f00;
@@ -183,7 +182,6 @@
     --kd-mockup-bar: rgba(230, 230, 230, 0.7);
     --kd-nav-active-bg: #21183c;
     --kd-nav-active-fg: #ffffff;
-    --kd-nav-active-border: #9575cd;
     --kd-adm-neutral: #bbbbbb;
     --kd-adm-success: #77ab41;
     --kd-adm-warning: #fda729;
