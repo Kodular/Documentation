@@ -4,46 +4,19 @@
  * shell.css and content.css only use the --kd-* names; the --md-* mappings hand them to the base theme.
  */
 
-/* Jost, self-hosted (Creator's typeface). Reached from assets/stylesheets/kodular/ as ../../fonts/ */
+/* Jost, self-hosted (Creator's typeface): the variable font, every weight from 100 to 900 in one
+ * file, and its italic. Reached from assets/stylesheets/kodular/ as ../../fonts/ */
 @font-face {
   font-family: Jost;
-  src: url("../../fonts/Jost-400-Book.otf") format("opentype");
-  font-weight: 400;
+  src: url("../../fonts/Jost-Variable.ttf") format("truetype");
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: Jost;
-  src: url("../../fonts/Jost-400-BookItalic.otf") format("opentype");
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: Jost;
-  src: url("../../fonts/Jost-500-Medium.otf") format("opentype");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: Jost;
-  src: url("../../fonts/Jost-600-Semi.otf") format("opentype");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: Jost;
-  src: url("../../fonts/Jost-700-Bold.otf") format("opentype");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: Jost;
-  src: url("../../fonts/Jost-700-BoldItalic.otf") format("opentype");
-  font-weight: 700;
+  src: url("../../fonts/Jost-VariableItalic.ttf") format("truetype");
+  font-weight: 100 900;
   font-style: italic;
   font-display: swap;
 }
