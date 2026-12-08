@@ -201,7 +201,7 @@
         document.querySelectorAll('img[alt="YOUTUBE"]').forEach(function (img) {
             const src = img.getAttribute('src');
             const id = src.split('/')[src.split('/').length - 1];
-            const video = '<iframe style="width: 100%;height: 450px;" src="https://www.youtube.com/embed/' + id + '?rel=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>';
+            const video = '<iframe style="width: 100%;height: 450px;" src="https://www.youtube-nocookie.com/embed/' + id + '?rel=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>';
             img.outerHTML = video;
         });
 
