@@ -218,5 +218,17 @@
             link.setAttribute('aria-label', 'Back to top');
             topic.appendChild(link);
         });
+
+        // The search draws itself in a shadow root that the page's styles cannot reach. Its host, the child of the
+        // body with a shadow root that holds a stylesheet, is in place as soon as the bundle has run. On a phone
+        // the search covers the screen and its close button comes up with a magnifier: there the button is the way back
+        const search = Array.from(document.body.children).find(function (el) {
+            return el.shadowRoot && el.shadowRoot.querySelector('style');
+        });
+        if (search) {
+            const style = document.createElement('style');
+            style.textContent = '@media (max-width: 740px) { button[aria-label="Close search"] > svg { display: none; } button[aria-label="Close search"]::after { content: ""; width: 18px; height: 18px; background-color: rgb(var(--color-foreground)); opacity: 0.5; -webkit-mask: var(--kd-icon-back) no-repeat center / contain; mask: var(--kd-icon-back) no-repeat center / contain; } }';
+            search.shadowRoot.appendChild(style);
+        }
     });
 })();

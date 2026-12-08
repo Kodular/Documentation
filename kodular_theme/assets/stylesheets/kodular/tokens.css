@@ -51,8 +51,10 @@
 :root {
   --md-text-font: "Jost";
   --md-code-font: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-  /* The arrow after the navigation entries that leave the site. */
+  /* The arrows: after the navigation entries that leave the site, and on the close button of the
+   * search bar where it covers a phone. */
   --kd-icon-external: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M7 7h10v10M7 17 17 7'/></svg>");
+  --kd-icon-back: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='m12 19-7-7 7-7'/><path d='M19 12H5'/></svg>");
 }
 
 /* Block-type chips keep their fills in both schemes; only the text on them follows the fill. */
