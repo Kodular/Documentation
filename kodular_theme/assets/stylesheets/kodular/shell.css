@@ -211,8 +211,8 @@
   color: var(--kd-link);
 }
 
-/* Overlays. Drawer, dialog and the floating table-of-contents button: panel background,
- * hairline, 4px radius (8px for the drawer) and the base theme's mid shadow. */
+/* Overlays. Dialog and the floating table-of-contents button: panel background, hairline, 4px
+ * radius and the base theme's mid shadow. */
 .md-dialog {
   background-color: var(--kd-bg);
   border: 1px solid var(--kd-border);
@@ -224,12 +224,20 @@
   color: var(--kd-fg);
 }
 
+/* Drawer. Below the desktop width the sidebar is the drawer, flush with the screen and closed by
+ * the hairline on its right. The base theme floats it inside the window with rounded corners and
+ * opens it a little away from the edge. */
 @media screen and (max-width: 76.234375em) {
   .md-sidebar--primary {
-    border: 1px solid var(--kd-border);
-    border-radius: 0.4rem;
+    top: 0;
+    height: 100%;
+    border-radius: 0;
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
+  }
+
+  [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
+    transform: translateX(12.1rem); /* its own width: the base theme adds the inset here too */
   }
 
   .md-nav .md-nav__title[for="__drawer"] {
