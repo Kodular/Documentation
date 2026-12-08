@@ -183,23 +183,11 @@
   border-left-color: var(--kd-primary);
 }
 
-/* Search field. Creator's outlined text field on the header bar; the overlay it opens is a
+/* Search field. The base theme's own filled field on the header bar; the overlay it opens is a
  * Shadow DOM and takes only the color tokens. */
-.md-search__button {
-  height: 1.8rem;
-  background-color: var(--kd-bg-bar);
-  border: 1px solid var(--kd-border-strong);
-  border-radius: 0.2rem;
-}
-
-.md-search__button:before,
-.md-search__button:after {
-  top: 0.4rem;
-}
-
 .md-search__button:hover,
 .md-search__button:focus {
-  background-color: var(--kd-bg-hover);
+  background-color: var(--kd-search-hover);
 }
 
 /* Footer. A panel with a hairline on top; the copyright line is already a caption, and the
