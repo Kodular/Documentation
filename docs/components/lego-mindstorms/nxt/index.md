@@ -1,3 +1,6 @@
+---
+icon: material-outlined/gamepad
+---
 # Overview <small>of LEGO® MINDSTORMS® > NXT</small>
 
 * [NXT Color Sensor](nxt-color-sensor.md)

@@ -1,3 +1,6 @@
+---
+icon: material-outlined/code
+---
 # Overview <small>of Dynamic Components</small>
 
 * [Dynamic Button](dynamic-button.md)

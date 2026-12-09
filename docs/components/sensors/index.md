@@ -1,3 +1,6 @@
+---
+icon: material-outlined/explore
+---
 # Overview <small>of Sensors</small>
 
 * [Accelerometer Sensor](accelerometer-sensor.md)

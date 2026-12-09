@@ -6,9 +6,9 @@ For further and personalized help, consider checking out [our community](https:/
 
 ## Get Started
 
-If you are new to Kodular, we strongly recommend checking out the [Guides Tab](/guides/).
+If you are new to Kodular, we strongly recommend checking out the [Guides Tab](guides/index.md).
 
-Start by searching what you need using the search bar at the top. You can also consider checking out [Components](/components/) or [Blocks](/blocks/).
+Start by searching what you need using the search bar at the top. You can also consider checking out [Components](components/index.md) or [Blocks](blocks/index.md).
 
 ## What is Kodular?
 
@@ -35,4 +35,4 @@ Using the Status Page you can check which services' of Kodular is working or in 
 ## Quick Start
 Watch a quick tutorial below to learn more about developing an app with Kodular.
 
-![YOUTUBE](RR2Qbpq3rNA)
+![type:video](https://www.youtube-nocookie.com/embed/RR2Qbpq3rNA?rel=0)

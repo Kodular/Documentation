@@ -1,3 +1,6 @@
+---
+icon: material-outlined/branding_watermark
+---
 # Overview <small>of Monetization > Advertising</small>
 
 * [AdColony Interstitial](adcolony-interstitial.md)

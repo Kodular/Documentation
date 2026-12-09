@@ -6,7 +6,7 @@ for a specific purpose.
 The **Component**'s behaviour is configured using <span class=keyword>*Blocks*</span>
 
 <br><br>
-![Illustration](/assets/images/other/components-blocks-illustration.jpg)
+![Illustration](../assets/images/other/components-blocks-illustration.jpg)
 
 Components + Blocks = Your Awesome App!
 {: .img-caption }
@@ -55,17 +55,17 @@ Like how a car has various parts, an app is constructed using various _Component
 Like the parts of the Car, some of these _Components_ are visible to the user of the app and they interact with 
 it, while some of the _components_ don't interact directly with the user.
 The _behaviour_ or the purpose of these _components_ are configured using the _Blocks_.
-The "how to perform the function of a component" part is configured by using the **_Blocks_ **.
+The "how to perform the function of a component" part is configured by using the **_Blocks_**.
 
 
 ## Types of Components
 
 
- * **<span class="keyword">Visible Components</span>:** The components that can be viewed in the _Viewer_ panel  of the _Designer_ page are known as Visible Component. They are visible to the user in the app and the user
+ * <span class="keyword">Visible Components</span>: The components that can be viewed in the _Viewer_ panel  of the _Designer_ page are known as Visible Component. They are visible to the user in the app and the user
   can interact with it directly and help in building the User Interface of the app.
 <br>
 
- * **<span class="keyword">Non-Visible Components</span>:** The components that are not viewed in the _Viewer_
+ * <span class="keyword">Non-Visible Components</span>: The components that are not viewed in the _Viewer_
    panel of the _Designer_ page are known as Non-Visible Component. They are the components that usually do other things like saving a _file_ to the device's storage, getting data from various sensors of the device
    etc. But, sometimes, these components may also be used to create visible elements in the app. For example,
    the **_Notifier_** component, which is a _Non-visible Component_ can be used to create a dialog which is visible on the device's screen.
@@ -88,7 +88,7 @@ Some these _Properties_ can either be set from **_Designer_** page, or through *
 set only through **_Blocks_** and some only from the **_Designer_**.
 
 <br><br>
-![property-blocks](/assets/images/other/property-block-example.jpg){: .preview-img }
+![property-blocks](../assets/images/other/property-block-example.jpg){: .preview-img }
 
 The _Setter and Getter_ block for the Background Color property of a button.
 {: .img-caption }
@@ -126,7 +126,7 @@ specified) namely _tag_ and _value To Store_. So this method can be <span class=
 in the blocks) along with the two data that it needs like shown below.
 
 <br><br>
-![method-block](/assets/images/other/method-block-example.png){: .preview-img }
+![method-block](../assets/images/other/method-block-example.png){: .preview-img }
 
 The _Method_ to store data in the Firebase DB.
 {: .img-caption }
@@ -147,7 +147,7 @@ If you want to change the _Button_ text when the user clicks it, you have to
 group the logic to change the text under the **_Button.Clicked_** event. This is shown below.
 
 <br><br>
-![event-block](/assets/images/other/event-block-example.png){: .preview-img }
+![event-block](../assets/images/other/event-block-example.png){: .preview-img }
 
 The _Event_ block for changing button text when clicked.
 {: .img-caption }

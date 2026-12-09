@@ -7,36 +7,23 @@
 
 The documentation source for [Kodular](https://www.kodular.io) lives is here.
 
-The documentation rendered using [MkDocs](https://www.mkdocs.org).
-This uses the [Material theme](https://squidfunk.github.io/mkdocs-material) for MkDocs.
+The documentation is built with Zensical, themed after Kodular Creator from `kodular_theme/`.
 
 ## Setting up
-1. Make sure you have Python and `virtualenv` installed on your system.
-
-2. Create a `virtualenv`
-```
-virtualenv kodular-docs-venv
-```
-
-3. Activate your `virtualenv`:
-  - On Linux : `source kodular-docs-venv/bin/activate`
-  - On Windows : `source kodular-docs-venv/Scripts/activate`
-
-4. Install the dependencies using `pip`:
+1. Zensical needs Python 3.11 or newer. Install the dependencies using `pip`, ideally into a virtual environment (`python -m venv .venv`):
 ```
 pip install -r requirements.txt
-``` 
-
-5. You can preview the docs locally using the command:
-```
-mkdocs serve
 ```
 
-If you run into this error,
+Alternatively, let `mise.toml` create a `.venv` for you.
+
+2. Preview the docs locally using the command:
 ```
-  MkDocs encountered as error parsing the configuration file: while constructing a Python object
-  cannot find module 'macros.blocks_macros' (No module named 'macros.blocks_macros')
-  in "/media/ghostfox/NewVolume1/documentation/mkdocs.yml", line 83, column 11
+zensical serve
 ```
-then make sure that the root directory of the repo is present in the PYTHONPATH 
-`$ export PYTHONPATH=$PYTHONPATH:$PWD` (replace $PWD with the root directory of the repo)
+and open `http://127.0.0.1:8008`.
+
+3. Build the docs using the command:
+```
+zensical build
+```

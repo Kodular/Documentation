@@ -1,3 +1,6 @@
+---
+icon: material-outlined/map
+---
 # Overview <small>of Maps</small>
 
 * [Circle](circle.md)

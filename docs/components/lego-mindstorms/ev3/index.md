@@ -1,3 +1,6 @@
+---
+icon: material-outlined/gamepad
+---
 # Overview <small>of LEGO® MINDSTORMS® > EV3</small>
 
 * [EV3 Color Sensor](ev3-color-sensor.md)

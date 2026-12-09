@@ -1,0 +1,359 @@
+/*
+ * Kodular Docs theme: page shell. Header, tabs, sidebars, navigation, table of contents, footer, overlays.
+ * Colors come from tokens.css; this file holds no color literals.
+ */
+
+/* Header. A solid bar with a hairline underneath, no backdrop blur; the site name and the
+ * icon buttons take the link color in light and the text color in dark. */
+.md-header {
+  color: var(--kd-link);
+  background-color: var(--kd-bg-bar);
+  border-bottom: 1px solid var(--kd-border);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+@media screen {
+  [data-md-color-scheme="slate"] .md-header {
+    color: var(--kd-fg);
+  }
+}
+
+.md-header__topic:first-child {
+  font-weight: 500;
+}
+
+/* Title. The base theme swaps the site name for the page's title once the page is scrolled; the
+ * theme's script lays a button over each of them that brings the page back to the top. Only the
+ * title on screen keeps its button in the tab order. */
+.kd-top-button {
+  position: absolute;
+  inset: 0;
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.md-header__title:not(.md-header__title--active) .md-header__topic + .md-header__topic > .kd-top-button,
+.md-header__title--active .md-header__topic:first-child > .kd-top-button {
+  visibility: hidden;
+}
+
+/* Tabs. The base theme's own text tabs with the underline, on the same kind of bar as the header. */
+.md-tabs {
+  background-color: var(--kd-bg-bar);
+  border-bottom: 1px solid var(--kd-border);
+  box-shadow: none; /* its top line would double the header's hairline */
+}
+
+/* Primary sidebar. A panel with a hairline on its right. The base theme leaves the sidebar
+ * box itself without a height and sizes the scroll area instead, so the scroll area carries
+ * the hairline that has to run the full column. */
+.md-sidebar--primary {
+  background-color: var(--kd-bg);
+  border-right: 1px solid var(--kd-border);
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    padding-bottom: 0; /* the box ends where the scroll area begins: overlapping, their two translucent hairlines add up in dark */
+  }
+
+  .md-sidebar--primary .md-sidebar__scrollwrap {
+    margin-right: -1px; /* its hairline continues the box's on the same pixel column */
+    border-right: 1px solid var(--kd-border);
+  }
+}
+
+/* Content. The columns start right under the tab row, with only their own padding in between. */
+.md-main__inner {
+  margin-top: 0;
+}
+
+/* Navigation. Rows with a 4px radius: the base theme's height in the sidebar, touching each
+ * other; 36px in the drawer, where they are touch targets. Every link carries a
+ * transparent 1px border so the selected state does not shift anything; the current page is
+ * Creator's selected tint, with no outline. Section labels are captions. The page's own table
+ * of contents is also nested inside the active navigation item, so the selected-item look stops
+ * at the navigation's own links and the entry keeps the table-of-contents look below. */
+.md-nav--primary .md-nav__link {
+  min-height: 1.8rem;
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 0.2rem;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__link {
+    min-height: 1.6rem;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .md-nav--primary .md-nav__list {
+    row-gap: 0; /* the base theme's 4px between rows is what made the list airy */
+  }
+}
+
+/* A category row's wrapper (title link plus arrow) gets neither, so it is not taller than its links. */
+.md-nav--primary .md-nav__container {
+  min-height: 0;
+  border: 0;
+}
+
+/* Category icons, the ones Kodular Creator shows, sit in the row's left padding: inline after the
+ * padding they pushed the names to the right of the name's own entries and wrapped the three
+ * longest. The row reaches the column's edge, so the icon keeps clear of the highlighted row's
+ * edge. */
+.md-nav--primary .md-nav__link:has(> svg) {
+  gap: 0.2rem; /* tight, so the icon keeps its distance from the row's edge without moving the name past its entries */
+  padding-left: 0.25rem;
+}
+
+.md-nav--primary .md-nav__link:has(> svg),
+.md-nav--primary .md-nav__container:has(a > svg) {
+  margin-left: 0;
+}
+
+.md-nav--primary .md-nav__link > svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.md-nav--primary .md-nav__container > :first-child {
+  padding-right: 0.4rem; /* the arrow follows anyway */
+}
+
+.md-nav--primary .md-nav__link[href]:hover:not(.md-nav__link--active),
+.md-nav--primary .md-nav__link[href]:focus:not(.md-nav__link--active),
+.md-nav--primary .md-nav__link[for]:hover:not(.md-nav__link--active),
+.md-nav--primary .md-nav__link[for]:focus:not(.md-nav__link--active) {
+  background-color: var(--kd-bg-hover);
+}
+
+.md-nav--primary .md-nav__item .md-nav__link--active:not(.md-nav--secondary .md-nav__link--active) {
+  color: var(--kd-nav-active-fg);
+  background-color: var(--kd-nav-active-bg);
+}
+
+/* A section's own page is a row of two controls, its link and its arrow. Selected, hovered or
+ * focused, the two are one row: the tint sits on the row and the controls keep no box of their own. */
+.md-nav--primary .md-nav__container:has(> .md-nav__link--active) {
+  background-color: var(--kd-nav-active-bg);
+}
+
+.md-nav--primary .md-nav__container:hover:not(:has(> .md-nav__link--active)),
+.md-nav--primary .md-nav__container:focus-within:not(:has(> .md-nav__link--active)) {
+  background-color: var(--kd-bg-hover);
+}
+
+.md-nav--primary .md-nav__item .md-nav__container > .md-nav__link:is(:hover, :focus, .md-nav__link--active):not(.md-nav--secondary .md-nav__link--active) {
+  background-color: transparent;
+}
+
+.md-nav--primary .md-nav__item--section .md-nav__container > a.md-nav__link,
+.md-nav--primary .md-nav__item--section > nav > ul > li > a.md-nav__link:has(> svg) { /* a page among the categories, as Screen: a label too, so its icon matches the others */
+  color: var(--kd-fg-light);
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+/* External targets. The navigation entries that leave the site, as Pricing and the Support tab,
+ * carry an arrow after their name in the link's own color. In the sidebar the name's box fills
+ * the row, so the arrow sits inside it and follows the text instead of landing at the row's edge. */
+.md-nav__link[href^="http"] .md-ellipsis::after,
+.md-tabs__link[href^="http"]::after {
+  content: "";
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-left: 0.3rem;
+  background-color: currentColor;
+  -webkit-mask: var(--kd-icon-external) no-repeat center / contain;
+  mask: var(--kd-icon-external) no-repeat center / contain;
+}
+
+.md-nav__link[href^="http"] .md-ellipsis {
+  display: flex; /* a row, as a tab is, so the arrow is centred on the whole line of its name */
+  align-items: center;
+}
+
+.md-tabs__link[href^="http"] {
+  align-items: center; /* a flex row: the label, then the arrow */
+}
+
+/* Table of contents. A panel with a hairline on its left; the title and the entries are
+ * captions, and every entry carries a transparent 2px bar so the active one does not shift. */
+@media screen and (min-width: 60em) {
+  .md-sidebar--secondary {
+    padding-bottom: 0; /* as in the primary sidebar: the box ends where the scroll area begins */
+    background-color: var(--kd-bg);
+    border-left: 1px solid var(--kd-border);
+  }
+
+  .md-sidebar--secondary .md-sidebar__scrollwrap {
+    margin-left: -1px; /* its hairline continues the box's on the same pixel column */
+    border-left: 1px solid var(--kd-border);
+  }
+}
+
+.md-sidebar--secondary .md-nav__title {
+  color: var(--kd-fg-light);
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+.md-nav--secondary .md-nav__link {
+  color: var(--kd-fg-light);
+  font-size: 0.65rem;
+  border-left: 2px solid transparent;
+}
+
+.md-sidebar--secondary .md-nav__link {
+  border-radius: 0; /* with the base theme's rounded corners the 2px bar would curve */
+}
+
+.md-nav--secondary .md-nav__link--active {
+  color: var(--kd-link);
+  border-left-color: var(--kd-primary);
+}
+
+/* Search field. One of Kodular Creator's text fields: 30px with a hairline outline, no fill,
+ * the prompt as a caption. Hovered or focused it takes the field's focus outline, and it shows
+ * a text cursor, as a field does. Its icon, prompt and shortcut are laid out in one centred row.
+ * The overlay it opens is a Shadow DOM and takes only the color tokens. */
+.md-search .md-search__button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 1.5rem;
+  padding: 0 0.3rem 0 0.5rem;
+  color: var(--kd-fg-light);
+  cursor: text;
+  background-color: transparent;
+  border: 1px solid var(--kd-border);
+  border-radius: 0.2rem;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.md-search .md-search__button::before,
+.md-search .md-search__button::after {
+  position: static;
+}
+
+.md-search .md-search__button::before {
+  background-color: currentColor;
+}
+
+.md-search .md-search__button::after {
+  margin-left: auto;
+  padding: 0 0.2rem;
+  line-height: 1.1rem;
+  background: transparent; /* the base theme's badge is cut out for its grey fill */
+  border: 1px solid var(--kd-border);
+  border-radius: 0.1rem;
+}
+
+.md-search .md-search__button:hover,
+.md-search .md-search__button:focus {
+  color: var(--kd-fg-light); /* the base theme darkens the prompt here; a field's placeholder does not change */
+  background-color: transparent;
+  border-color: var(--kd-primary);
+}
+
+/* Footer. A panel with a hairline on top; the copyright line is already a caption, and the
+ * social icons take the link color on hover. */
+.md-footer-meta {
+  background-color: var(--kd-bg);
+  border-top: 1px solid var(--kd-border);
+}
+
+.md-social__link:hover,
+.md-social__link:focus {
+  color: var(--kd-link);
+}
+
+/* Overlays. Dialog and the floating table-of-contents button: panel background, hairline, 4px
+ * radius and the base theme's mid shadow. */
+.md-dialog {
+  background-color: var(--kd-bg);
+  border: 1px solid var(--kd-border);
+  border-radius: 0.2rem;
+  box-shadow: var(--md-shadow-z2);
+}
+
+.md-dialog__inner {
+  color: var(--kd-fg);
+}
+
+/* Drawer. Below the desktop width the sidebar is the drawer, flush with the screen and closed by
+ * the hairline on its right. The base theme floats it inside the window with rounded corners and
+ * opens it a little away from the edge. */
+@media screen and (max-width: 76.234375em) {
+  .md-sidebar--primary {
+    top: 0;
+    height: 100%;
+    border-radius: 0;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
+    transform: translateX(12.1rem); /* its own width: the base theme adds the inset here too */
+  }
+
+  .md-nav .md-nav__title[for="__drawer"] {
+    border-bottom: 1px solid var(--kd-border);
+  }
+
+  .md-nav--primary .md-nav__container > :first-child {
+    padding-right: 0.2rem; /* with the drawer's scrollbar there is 1px too little for the longest name */
+  }
+}
+
+@media screen and (max-width: 59.984375em) {
+  .md-sidebar--secondary .md-sidebar-button {
+    color: var(--kd-fg-light);
+    background-color: var(--kd-bg);
+    border: 1px solid var(--kd-border);
+    border-radius: 0.2rem;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .md-sidebar--secondary .md-sidebar-button:focus,
+  .md-sidebar--secondary .md-sidebar-button:hover {
+    color: var(--kd-fg-light);
+    background-color: var(--kd-bg-hover);
+  }
+
+  .md-sidebar--secondary .md-sidebar__inner {
+    border: 1px solid var(--kd-border);
+    border-radius: 0.2rem;
+  }
+}
+
+/* Focus. A visible ring in the primary color, keyboard only. */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--kd-primary);
+  outline-offset: 0.1rem;
+}
+
+/* Reduced motion. No transitions on the shell's moving parts. */
+@media (prefers-reduced-motion: reduce) {
+  .md-header__button,
+  .md-search__button,
+  .md-tabs__link,
+  .md-nav__link,
+  .md-sidebar--primary,
+  .md-sidebar--secondary .md-sidebar-button,
+  .md-sidebar--secondary .md-sidebar__inner,
+  .md-dialog,
+  .md-overlay {
+    transition: none;
+  }
+}

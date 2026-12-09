@@ -1,3 +1,6 @@
+---
+icon: material-outlined/color_lens
+---
 # Overview <small>of Drawing and Animation</small>
 
 * [Ball](ball.md)

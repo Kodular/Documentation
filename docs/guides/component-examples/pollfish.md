@@ -10,7 +10,7 @@ You will first have to sign up for a free Pollfish account and register your app
 
 <br><br>
 <div class="browser-mockup">
-  <img src="/assets/images/guides/pollfish/ext_signup.jpg" />
+  <img src="../../../assets/images/guides/pollfish/ext_signup.jpg" />
 </div>
 <br><br>
 
@@ -19,7 +19,7 @@ Once you've signed up successfully, you should be redirected to your Pollfish da
 
 <br><br>
 <div class="browser-mockup">
-  <img src="/assets/images/guides/pollfish/ext_dashboard.jpg" />
+  <img src="../../../assets/images/guides/pollfish/ext_dashboard.jpg" />
 </div>
 <br><br>
 
@@ -28,7 +28,7 @@ Click on "Create App" and fill in details of your Android application. Submit th
 
 <br><br>
 <div class="browser-mockup">
-  <img src="/assets/images/guides/pollfish/ext_create.jpg" />
+  <img src="../../../assets/images/guides/pollfish/ext_create.jpg" />
 </div>
 <br><br>
 
@@ -47,7 +47,7 @@ Select the Pollfish component and head over to the Properties panel. Set the `AP
 
 <br><br>
 <div class="browser-mockup">
-  <img src="/assets/images/guides/pollfish/d_pollfish-1.jpg" />
+  <img src="../../../assets/images/guides/pollfish/d_pollfish-1.jpg" />
 </div>
 <br><br>
 
@@ -59,7 +59,7 @@ Your designer should look like this:
 
 <br><br>
 <div class="browser-mockup">
-  <img src="/assets/images/guides/pollfish/d_pollfish-2.jpg" />
+  <img src="../../../assets/images/guides/pollfish/d_pollfish-2.jpg" />
 </div>
 <br><br>
 
@@ -67,36 +67,36 @@ Your designer should look like this:
 
 Before we can let the user open a survey, we have to ensure that it is loaded and ready. Use the `Survey Received` block to check if the survey has loaded. We will be storing the status of the survey in a global variable called `surveyReceived`.
 
-![](/assets/images/guides/pollfish/v_survey-received.png)
-![](/assets/images/guides/pollfish/e_survey-received.png)
+![](../../assets/images/guides/pollfish/v_survey-received.png)
+![](../../assets/images/guides/pollfish/e_survey-received.png)
 
 We then listen to clicks on the `Button`. We show the survey only if it has loaded.
 
-![](/assets/images/guides/pollfish/e_button-click.png)
+![](../../assets/images/guides/pollfish/e_button-click.png)
 
 It is sometimes possible that no survey is available to be shown to the user. We create a procedure called `SurveyNotAvailable` to handle cases when loading the survey fails.
 
-![](/assets/images/guides/pollfish/p_survey-not-available.png)
+![](../../assets/images/guides/pollfish/p_survey-not-available.png)
 
 The procedure will be called if no survey was available or if the user was ineligible or rejected.
-![](/assets/images/guides/pollfish/e_survey-not-available.png)
-![](/assets/images/guides/pollfish/e_user-not-eligible.png)
-![](/assets/images/guides/pollfish/e_user-rejected.png)
+![](../../assets/images/guides/pollfish/e_survey-not-available.png)
+![](../../assets/images/guides/pollfish/e_user-not-eligible.png)
+![](../../assets/images/guides/pollfish/e_user-rejected.png)
 
 Finally, we handle a successful survey result using the `Survey Completed` block. This is where you can reward your users with non-cash items (in-game coins, credits, etc.)
-![](/assets/images/guides/pollfish/e_survey-completed.png)
+![](../../assets/images/guides/pollfish/e_survey-completed.png)
 
 
 ## Conclusion
 
-![](/assets/images/guides/pollfish/pr_survey.png){: .preview-img}
+![](../../assets/images/guides/pollfish/pr_survey.png){: .preview-img}
 
-![](/assets/images/guides/pollfish/pr_reward.png){: .preview-img}
+![](../../assets/images/guides/pollfish/pr_reward.png){: .preview-img}
 
 The finished project
 {: .img-caption}
 
-![](/assets/images/guides/pollfish/blocks.png)
+![](../../assets/images/guides/pollfish/blocks.png)
 
 All the blocks we've used
 {: .img-caption}
@@ -120,4 +120,4 @@ Head over to your Pollfish dashboard and request an approval. You will need to s
 
 ## Downloads
 
- Get the AIA file <a href="/media/aia/pollfish.aia">here</a>.
+ Get the AIA file <a href="../../../media/aia/pollfish.aia">here</a>.

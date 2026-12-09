@@ -1,0 +1,11 @@
+{#
+  Kodular Docs theme. Only the stylesheet links are added here; everything else comes from Zensical's base theme.
+#}
+{% extends "base.html" %}
+
+{% block styles %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'assets/stylesheets/kodular/tokens.css' | url }}">
+  <link rel="stylesheet" href="{{ 'assets/stylesheets/kodular/shell.css' | url }}">
+  <link rel="stylesheet" href="{{ 'assets/stylesheets/kodular/content.css' | url }}">
+{% endblock %}

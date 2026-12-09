@@ -8,19 +8,19 @@ There are three main types of color blocks:
 
 ## basic color blocks {#basic}
 
-![](/assets/images/blocks/colors/basiccolorblock.png)
+![](../assets/images/blocks/colors/basiccolorblock.png)
 
 This is a basic color block. It has a small square shape and has a color in the middle that represents the color stored internally in this block.
 
 If you click on the color in the middle, a pop-up appears on the screen with a table of 70 colors that you can choose from. Clicking on a new color will change the current color of your basic color block.
 
-![](/assets/images/blocks/colors/colorblock.gif)
+![](../assets/images/blocks/colors/colorblock.gif)
 
 Each basic color block that you drag from the Colors drawer to the Blocks Editor screen will display a table with the same colors when clicked.
 
 ## make color {#make}
 
-![](/assets/images/blocks/colors/makecolor.png)
+![](../assets/images/blocks/colors/makecolor.png)
 
 `make color`
 
@@ -32,7 +32,7 @@ takes in a list of 3 or 4 numbers. These numbers in this list represent values i
 
 ## split color {#split}
 
-![](/assets/images/blocks/colors/splitcolor.png)
+![](../assets/images/blocks/colors/splitcolor.png)
 
 `split color`
 

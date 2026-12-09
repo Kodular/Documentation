@@ -9,3 +9,4 @@ src/
 __pycache__/
 kodular-docs/
 .cache/
+.venv/

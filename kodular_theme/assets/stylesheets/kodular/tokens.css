@@ -1,0 +1,212 @@
+/*
+ * Kodular Docs theme: design tokens.
+ * Light = Kodular Creator "Light", dark = Kodular Creator "Knight".
+ * shell.css and content.css only use the --kd-* names; the --md-* mappings hand them to the base theme.
+ */
+
+/* Jost, self-hosted (Creator's typeface): the variable font, every weight from 100 to 900 in one
+ * file, and its italic. Reached from assets/stylesheets/kodular/ as ../../fonts/ */
+@font-face {
+  font-family: Jost;
+  src: url("../../fonts/Jost-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Jost;
+  src: url("../../fonts/Jost-VariableItalic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --md-text-font: "Jost";
+  --md-code-font: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  /* The arrows: after the navigation entries that leave the site, and on the close button of the
+   * search bar where it covers a phone. */
+  --kd-icon-external: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M7 7h10v10M7 17 17 7'/></svg>");
+  --kd-icon-back: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='m12 19-7-7 7-7'/><path d='M19 12H5'/></svg>");
+}
+
+/* Block-type chips keep their fills in both schemes; only the text on them follows the fill. */
+:root,
+[data-md-color-scheme="default"] {
+  --kd-chip-rw: #c8c8c8;
+  --kd-chip-bd: #000000;
+  --kd-chip-number: #3f71b5;
+  --kd-chip-text: #b32d5e;
+  --kd-chip-list: #49a6d4;
+  --kd-chip-color: #7d7d7d;
+  --kd-chip-boolean: #77ab41;
+  --kd-chip-component: #8bc34a;
+  --kd-chip-any: #d05f2d;
+  --kd-chip-enum: #9b59b6;
+  --kd-chip-on-light: #111111;
+  --kd-chip-on-dark: #ffffff;
+  /* Event block parameters (Creator's salmon boxes) and the browser mock-up's window dots; the same in both schemes. */
+  --kd-event-param-fill: #de8f6c;
+  --kd-event-param-stroke: #e7af96;
+  --kd-mockup-lamp-1: #ff4444;
+  --kd-mockup-lamp-2: #99bb33;
+  --kd-mockup-lamp-3: #ffbb55;
+  --kd-mockup-field: #ffffff;
+}
+
+/* Light: Creator "Light" */
+:root,
+[data-md-color-scheme="default"] {
+  --kd-link: #4527a0;
+  --kd-primary: #4527a0;
+  --kd-primary-dark: #311b92;
+  --kd-primary-light: #b39ddb;
+  --kd-fg: rgba(0, 0, 0, 0.87);
+  --kd-fg-light: #666666;
+  --kd-fg-lighter: #767676;
+  --kd-fg-lightest: rgba(0, 0, 0, 0.07);
+  --kd-bg: #ffffff;
+  --kd-bg-bar: #ffffff;
+  --kd-bg-hover: #eeeeee;
+  --kd-bg-selected: #cfc4f2;
+  --kd-border: #dddddd;
+  --kd-danger: #cc0000;
+  --kd-danger-bg: #fdecea;
+  --kd-code-fg: #333333;
+  --kd-code-bg: #f5f5f5;
+  --kd-scrollbar: #aaaaaa;
+  --kd-mark: rgba(255, 64, 129, 0.25);
+  --kd-accent-transparent: rgba(69, 39, 160, 0.1);
+  --kd-column-tint: rgba(207, 196, 242, 0.35);
+  --kd-mockup-bar: rgba(230, 230, 230, 0.7);
+  --kd-nav-active-bg: #cfc4f2;
+  --kd-nav-active-fg: #111111;
+  --kd-adm-neutral: #666666;
+  --kd-adm-success: #2e7d32;
+  --kd-adm-warning: #a35f00;
+  --kd-adm-danger: #cc0000;
+
+  --md-primary-fg-color: var(--kd-link);
+  --md-primary-fg-color--light: var(--kd-primary-light);
+  --md-primary-fg-color--dark: var(--kd-primary-dark);
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-accent-fg-color: var(--kd-link);
+  --md-accent-fg-color--transparent: var(--kd-accent-transparent);
+  --md-accent-bg-color: #ffffff;
+  --md-accent-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-default-fg-color: var(--kd-fg);
+  --md-default-fg-color--light: var(--kd-fg-light);
+  --md-default-fg-color--lighter: var(--kd-fg-lighter);
+  --md-default-fg-color--lightest: var(--kd-fg-lightest);
+  --md-default-bg-color: var(--kd-bg);
+  --md-default-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-default-bg-color--lighter: rgba(255, 255, 255, 0.5);
+  --md-default-bg-color--lightest: rgba(255, 255, 255, 0.1);
+  --md-code-fg-color: var(--kd-code-fg);
+  --md-code-bg-color: var(--kd-code-bg);
+  --md-code-bg-color--light: rgba(245, 245, 245, 0.7);
+  --md-code-bg-color--lighter: rgba(245, 245, 245, 0.3);
+  --md-typeset-color: var(--kd-fg);
+  --md-typeset-a-color: var(--kd-link);
+  --md-typeset-mark-color: var(--kd-mark);
+  --md-typeset-kbd-color: var(--kd-code-bg);
+  --md-typeset-kbd-accent-color: var(--kd-bg);
+  --md-typeset-kbd-border-color: var(--kd-border);
+  --md-typeset-table-color: var(--kd-border);
+  --md-typeset-table-color--light: var(--kd-fg-lightest);
+  --md-admonition-fg-color: var(--kd-fg);
+  --md-admonition-bg-color: var(--kd-bg);
+  --md-warning-fg-color: var(--kd-danger);
+  --md-warning-bg-color: var(--kd-danger-bg);
+  --md-shadow-z1: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.1), 0 0 0.05rem rgba(0, 0, 0, 0.14);
+  --md-shadow-z2: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.14), 0 0 0.05rem rgba(0, 0, 0, 0.25);
+  --md-shadow-z3: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.2), 0 0 0.05rem rgba(0, 0, 0, 0.35);
+  --color-foreground: 0 0 0;
+  --color-background: 255 255 255;
+  --color-background-subtle: 238 238 238;
+  --color-backdrop: 255 255 255;
+}
+
+/* Dark: Creator "Knight". Inside @media screen so printing stays light, as in the base theme. */
+@media screen {
+  [data-md-color-scheme="slate"] {
+    --kd-link: #b39ddb;
+    --kd-primary: #7955e5;
+    --kd-primary-dark: #4527a0;
+    --kd-primary-light: #cfc4f2;
+    --kd-fg: #ffffff;
+    --kd-fg-light: #dddddd;
+    --kd-fg-lighter: #bbbbbb;
+    --kd-fg-lightest: rgba(255, 255, 255, 0.08);
+    --kd-bg: #111111;
+    --kd-bg-bar: #222222;
+    --kd-bg-hover: #222222;
+    --kd-bg-selected: #21183c;
+    --kd-border: rgba(255, 255, 255, 0.2);
+    --kd-danger: #ff7a7a;
+    --kd-danger-bg: #3a1a1a;
+    --kd-code-fg: #eeeeee;
+    --kd-code-bg: #1d1d1d;
+    --kd-scrollbar: #444444;
+    --kd-mark: rgba(255, 64, 129, 0.35);
+    --kd-accent-transparent: rgba(179, 157, 219, 0.16);
+    --kd-column-tint: rgba(33, 24, 60, 0.25);
+    --kd-mockup-bar: rgba(230, 230, 230, 0.7);
+    --kd-nav-active-bg: #21183c;
+    --kd-nav-active-fg: #ffffff;
+    --kd-adm-neutral: #bbbbbb;
+    --kd-adm-success: #77ab41;
+    --kd-adm-warning: #fda729;
+    --kd-adm-danger: #ff7a7a;
+
+    --md-primary-fg-color: var(--kd-link);
+    --md-primary-fg-color--light: var(--kd-primary-light);
+    --md-primary-fg-color--dark: var(--kd-primary-dark);
+    --md-primary-bg-color: #ffffff;
+    --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+    --md-accent-fg-color: var(--kd-link);
+    --md-accent-fg-color--transparent: var(--kd-accent-transparent);
+    --md-accent-bg-color: #ffffff;
+    --md-accent-bg-color--light: rgba(255, 255, 255, 0.7);
+    --md-default-fg-color: var(--kd-fg);
+    --md-default-fg-color--light: var(--kd-fg-light);
+    --md-default-fg-color--lighter: var(--kd-fg-lighter);
+    --md-default-fg-color--lightest: var(--kd-fg-lightest);
+    --md-default-bg-color: var(--kd-bg);
+    --md-default-bg-color--light: rgba(17, 17, 17, 0.7);
+    --md-default-bg-color--lighter: rgba(17, 17, 17, 0.5);
+    --md-default-bg-color--lightest: rgba(255, 255, 255, 0.1);
+    --md-code-fg-color: var(--kd-code-fg);
+    --md-code-bg-color: var(--kd-code-bg);
+    --md-code-bg-color--light: rgba(29, 29, 29, 0.7);
+    --md-code-bg-color--lighter: rgba(29, 29, 29, 0.3);
+    --md-typeset-color: var(--kd-fg);
+    --md-typeset-a-color: var(--kd-link);
+    --md-typeset-mark-color: var(--kd-mark);
+    --md-typeset-kbd-color: var(--kd-code-bg);
+    --md-typeset-kbd-accent-color: var(--kd-bg);
+    --md-typeset-kbd-border-color: var(--kd-border);
+    --md-typeset-table-color: var(--kd-border);
+    --md-typeset-table-color--light: var(--kd-fg-lightest);
+    --md-admonition-fg-color: var(--kd-fg);
+    --md-admonition-bg-color: var(--kd-bg);
+    --md-warning-fg-color: var(--kd-danger);
+    --md-warning-bg-color: var(--kd-danger-bg);
+    --md-shadow-z1: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.4), 0 0 0.05rem rgba(0, 0, 0, 0.5);
+    --md-shadow-z2: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.5), 0 0 0.05rem rgba(0, 0, 0, 0.6);
+    --md-shadow-z3: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.6), 0 0 0.05rem rgba(0, 0, 0, 0.7);
+    --color-foreground: 255 255 255;
+    --color-background: 17 17 17;
+    --color-background-subtle: 34 34 34;
+    --color-backdrop: 51 51 51;
+  }
+}
+
+::selection {
+  background-color: var(--kd-mark);
+}
+
+html {
+  scrollbar-color: var(--kd-scrollbar) transparent;
+}

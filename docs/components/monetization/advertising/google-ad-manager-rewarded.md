@@ -9,7 +9,7 @@
 ## Overview
 
 A visible component that shows rewarded video ads Google Ad Manager.  
-Note\: This component is currently available on an invite-only basis. Click <a href\="https\://my.kodular.io/payments">here</a> for more information on how to request an invite.
+Note\: This component is currently available on an invite-only basis. Click <a href="https://my.kodular.io/payments">here</a> for more information on how to request an invite.
 
 ??? example "Permissions"
     * [com.google.android.gms.permission.AD_ID](https://developer.android.com/reference/android/Manifest.permission.html#com.google.android.gms.permission.AD_ID)

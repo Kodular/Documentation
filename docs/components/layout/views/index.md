@@ -1,3 +1,6 @@
+---
+icon: material-outlined/view_array
+---
 # Overview <small>of Layout > Views</small>
 
 * [Bottom Sheet](bottom-sheet.md)

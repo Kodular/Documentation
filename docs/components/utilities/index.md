@@ -1,3 +1,6 @@
+---
+icon: material-outlined/work_outline
+---
 # Overview <small>of Utilities</small>
 
 * [Animation Utilities](animation-utilities.md)

@@ -1,6 +1,9 @@
+---
+icon: material-outlined/table_chart
+---
 # Overview <small>of Layout</small>
 
-* [Layout > General](general/index.md)
-* [Layout > Lists](lists/index.md)
-* [Layout > Views](views/index.md)
-* [Layout > Navigation](navigation/index.md)
+* [:material-outlined-dashboard: Layout > General](general/index.md)
+* [:material-outlined-dns: Layout > Lists](lists/index.md)
+* [:material-outlined-view_array: Layout > Views](views/index.md)
+* [:material-outlined-control_camera: Layout > Navigation](navigation/index.md)
