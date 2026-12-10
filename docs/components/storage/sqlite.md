@@ -9,7 +9,7 @@
 ## Overview
 
 A non-visible component that accesses the application''s SQLite database.   
-Component credits\: Carlos Pedroza
+Component credits: Carlos Pedroza
 
 ## Events
 

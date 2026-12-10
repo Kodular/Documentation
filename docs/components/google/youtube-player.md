@@ -7,7 +7,7 @@
 ## Overview
 
 A visible component that plays YouTube videos.  
-Note\: For this component to work correctly, set the MIN API to 17 (Android 4.2).
+Note: For this component to work correctly, set the MIN API to 17 (Android 4.2).
 
 ??? example "Permissions"
     * [android.permission.INTERNET](https://developer.android.com/reference/android/Manifest.permission.html#INTERNET)

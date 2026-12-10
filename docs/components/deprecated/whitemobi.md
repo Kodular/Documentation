@@ -11,7 +11,7 @@
 
 ## Overview
 
-The WhiteMobi component allows you to show WhiteMobi offerwalls in your app. Get an API key at http\://whitemobi.com/
+The WhiteMobi component allows you to show WhiteMobi offerwalls in your app. Get an API key at http://whitemobi.com/
 
 ??? example "Permissions"
     * [android.permission.INTERNET](https://developer.android.com/reference/android/Manifest.permission.html#INTERNET)
