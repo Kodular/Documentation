@@ -8,7 +8,7 @@
 
 ## Overview
 
-A non-visible component that generates directions between two locations using a service called https\://openrouteservice.org. Note\: For this component to work correctly, provide a valid API key from that service.
+A non-visible component that generates directions between two locations using a service called https://openrouteservice.org. Note: For this component to work correctly, provide a valid API key from that service.
 
 ??? example "Permissions"
     * [android.permission.INTERNET](https://developer.android.com/reference/android/Manifest.permission.html#INTERNET)
