@@ -12,6 +12,9 @@ extra_javascript = [
   "assets/js/blockly_compressed.js",
   "assets/js/extra.js",
 ]
+extra_css = [
+  "assets/stylesheets/extra.css",
+]
 nav = [
   { "Home" = [
       "index.md",
