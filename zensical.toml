@@ -57,6 +57,7 @@ nav = [
       { "Keyboard Shortcuts" = "guides/keyboard-shortcuts.md" },
       { "Monetization" = "guides/monetization.md" },
     ] },
+  # kodular-docs:components:start
   { "Components" = [
       "components/index.md",
       { "Screen" = "components/screen.md" },
@@ -337,6 +338,7 @@ nav = [
           { "Shortcut Badge" = "components/experimental/shortcut-badge.md" },
         ] },
     ] },
+  # kodular-docs:components:end
   { "Blocks" = [
       "blocks/index.md",
       { "Control" = "blocks/control.md" },
