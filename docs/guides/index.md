@@ -153,5 +153,47 @@ The _Event_ block for changing button text when clicked.
 {: .img-caption }
 
 
+## Working in Creator
+
+Everyday settings and areas that are not tied to one component.
+
+* [Project settings](project-settings.md): app name, icon, splash screen, themes, package name, versions, and API keys.
+* [Publishing your app](publishing.md): APK versus app bundle, and the steps to get onto Google Play.
+* [Your keystore](keystore.md): the signing file that lets you update a published app.
+* [Working with multiple screens](multiple-screens.md): add, copy, and remove screens, and pass data between them.
+* [Backups and Trash](backups-and-trash.md): restore points for screens, and the 30 day trash for projects.
+* [Assets](assets.md): upload and manage the files that ship inside your app.
+* [Responsive sizing](responsive-design.md): Fixed versus Responsive, and Fill Parent, percentages, and pixels.
+* [Importing extensions](importing-extensions.md): add an extension file to your palette.
+* [Companion troubleshooting](companion-troubleshooting.md): reset the connection and refresh the Companion screen.
+
+## Monetization setup
+
+Ad components need the Max plan and the right IDs in the right place. Start with the settings table, then follow your network.
+
+* [Kodular Monetize](monetization.md): how billing works and what the build dialogs mean.
+* [Ad network settings in Project settings](monetization/project-settings.md): which field serves which network.
+* [Google AdMob and Ad Manager](monetization/google-ads.md)
+* [Start.io](monetization/startio.md)
+* [Unity Ads](monetization/unity.md)
+* [AppLovin MAX](monetization/applovin-max.md)
+* [Facebook (Meta)](monetization/meta.md)
+* [Offerwalls](monetization/offerwalls.md): Tapjoy, Torox, Yandex, and Pangle.
+* [Native ads](monetization/native-ads.md): build the ad layout yourself and wire it to your components.
+* [Choosing an ad format](monetization/choosing-formats.md)
+* [Test Mode and troubleshooting](monetization/test-mode.md)
+
+## Kodular AI
+
+Kodular AI is a chat panel in the Designer. It can explain your project, build and change screens in Edit Mode, and plan multi-screen features in Plan Mode.
+
+* [Kodular AI](kodular-ai/index.md): what it can do, what it cannot do, and credits.
+* [Getting started with Kodular AI](kodular-ai/getting-started.md): open the panel, pick a mode, and review changes before you apply them.
+* [Writing good prompts for Kodular AI](kodular-ai/writing-prompts.md): vague versus good prompts, with examples.
+* [Build a screen with Kodular AI](kodular-ai/build-a-screen.md): a worked example, from prompt to Companion test.
+* [Fix a bug with the Companion](kodular-ai/fix-a-bug.md): debug a live app using logs, live values, and a screen capture.
+* [Kodular AI troubleshooting](kodular-ai/troubleshooting.md): out of credits, failed requests, and undoing a bad change.
+
+
 !!! tip ""
     If you have any queries or doubts, feel free to ask about it on the [community](https://community.kodular.io)

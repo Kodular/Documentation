@@ -8,6 +8,8 @@ Visit the below pages to learn how to connect the companion via different ways:
 
 - [Via USB](usb.md)
 
+If you are already connected and something is not working, see [Companion troubleshooting](../companion-troubleshooting.md).
+
 ## Installing the Kodular Companion on Android Phone / Emulator
 
 **Step 1:** Download the [Kodular Companion from the Google Play Store](https://play.google.com/store/apps/details?id=io.makeroid.companion).

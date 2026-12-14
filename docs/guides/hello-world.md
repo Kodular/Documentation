@@ -64,10 +64,11 @@ The _Properties Panel_ for the Button should be visible now.
 **Step 3**  Now, find the _**Text**_ property in that panel and change that to `Hello World!`.  
 If you have connected your companion and testing using it, then now the change should be reflected on the device.
 
-**Step 4**  Now, you can select `Export` menu from the top menubar to build your project into an APK, which can be installed in an Android device.
+**Step 4**  Click the `Export` menu in the top bar, then choose **Android App (.apk)**. The menu also offers **Android App Bundle (.aab)** for Google Play.
 
-**Step 5** Once the APK is built, the APK will either be downloaded onto your computer, or the barcode to the link will be shown based on the option you chose.  
-You can transfer the APK onto the Android device and you can install your own app on the device!
+**Step 5** Wait for the build to finish. Download the APK file, transfer it to an Android device, and install it. You now have your own app on the device!
+
+For Google Play, see [Publishing your app](publishing.md).
 
 
 !!! success "Yay!"
