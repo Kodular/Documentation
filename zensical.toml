@@ -59,6 +59,11 @@ nav = [
         ] },
       { "Keyboard Shortcuts" = "guides/keyboard-shortcuts.md" },
       { "Monetization" = "guides/monetization.md" },
+      { "Google Ad Manager" = [
+          { "Ad Manager and AdMob" = "guides/google-ad-manager/ad-manager-and-admob.md" },
+          { "Set up app-ads.txt" = "guides/google-ad-manager/app-ads-txt.md" },
+          { "Consent messages" = "guides/google-ad-manager/consent.md" },
+        ] },
     ] },
   # kodular-docs:components:start
   { "Components" = [
