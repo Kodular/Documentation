@@ -8,7 +8,7 @@
 
 ## Overview
 
-A visible component that shows rewarded video ads Google Ad Manager.
+A visible component that shows rewarded video ads from Google Ad Manager.
 
 ??? example "Permissions"
     * [com.google.android.gms.permission.AD_ID](https://developer.android.com/reference/android/Manifest.permission.html#com.google.android.gms.permission.AD_ID)
