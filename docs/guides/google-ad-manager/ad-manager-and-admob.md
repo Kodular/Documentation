@@ -28,5 +28,7 @@ Both networks offer the same six components:
 
 Ad units from Google need two things outside Kodular Creator:
 
-* [Set up app-ads.txt](app-ads-txt.md), so that Google Ad Manager knows who sells your app's inventory.
+* **app-ads.txt.** Google uses this file to establish who owns your app. Each network has its own way to create and check it:
+    * Google Ad Manager: [Set up app-ads.txt for Google Ad Manager](app-ads-txt.md).
+    * Google AdMob: see [Using AdMob](app-ads-txt.md#using-admob) on the same page.
 * [Consent messages](consent.md), so that your app asks users for consent where Google requires it.
