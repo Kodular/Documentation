@@ -6,8 +6,7 @@
 
 ## Overview
 
-A layout component for showing native ads from Google Ad Manager.  
-Note: This component is currently available on an invite-only basis. Click [here](https://my.kodular.io/payments) for more information on how to request an invite.
+A layout component for showing native ads from Google Ad Manager.
 
 ??? example "Permissions"
     * [com.google.android.gms.permission.AD_ID](https://developer.android.com/reference/android/Manifest.permission.html#com.google.android.gms.permission.AD_ID)
