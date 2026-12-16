@@ -22,6 +22,7 @@ Turn on **Test Mode** in the component. The component then treats the device as 
 
 ## If the message does not appear
 
-* The **Google Ads App ID** in Project settings does not belong to the app you created the message for.
-* No message has been created for that app in your Google account.
+* If you use AdMob, your AdMob account has to be approved by Google before the UMP SDK shows privacy messages. Accounts that are pending verification or disapproved behave as if consent were not required, even in Test Mode.
+* The **Google Ads App ID** in Project settings does not belong to the app you published the message for.
+* No message has been published for that app in your Google account.
 * The user already answered, or is in a region where Google does not require consent.
