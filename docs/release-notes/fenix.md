@@ -2,7 +2,7 @@
 
 ![Kodular Fenix](https://assets.kodular.io/images/creator/versions/fenix_white.png)
 
-## 1.5 Fenix   \|   _15 July 2021_
+## 1.5 Fenix *15 July 2021*{:.release-date }
 
 ### Major Changes
 
@@ -126,7 +126,7 @@ that have been moved:*
 - [Mitigate **Chrome 89 change**](https://github.com/mit-cml/appinventor-sources/commit/b4557d64c8938e60298e5376157365c0c98a6b72).
 The Companion should now work as expected on Chromium browsers.
 
-## 1.5.1 Fenix   \|   _02 August 2021_
+## 1.5.1 Fenix *02 August 2021*{:.release-date }
 
 ### Behaviour Changes
 
@@ -162,7 +162,7 @@ The Companion should now work as expected on Chromium browsers.
 
 - [Fix issue with extension info being lost in builds](https://github.com/mit-cml/appinventor-sources/pull/2491)
 
-## 1.5.2 Fenix   \|   _15 September 2021_
+## 1.5.2 Fenix *15 September 2021*{:.release-date }
 
 ### Behaviour Changes
 
@@ -192,7 +192,7 @@ The Companion should now work as expected on Chromium browsers.
 - [Fix AAB asset compression breaking media files.](https://github.com/mit-cml/appinventor-sources/pull/2530)
 *Assets within AAB files should now work properly with multimedia components.
 
-## 1.5.3 Fenix   \|   _03 October 2021_
+## 1.5.3 Fenix *03 October 2021*{:.release-date }
 
 ### Behaviour Changes
 
@@ -205,7 +205,7 @@ The Companion should now work as expected on Chromium browsers.
 *It turns out that the Java Properties class was reading/writing using a different default charset depending on whether
   the method is called with an InputStream or a Reader.*
 
-## 1.5.4 Fenix   \|   _26 April 2022_
+## 1.5.4 Fenix *26 April 2022*{:.release-date }
 
 ### Behaviour Changes
 
@@ -247,7 +247,7 @@ _Not available to new projects anymore_
 
 - [Implement multidex in the buildserver.](https://github.com/mit-cml/appinventor-sources/pull/2187)
 
-## 1.5.5 Fenix   \|   _26 June 2022_
+## 1.5.5 Fenix *26 June 2022*{:.release-date }
 
 ### Behaviour Changes
 
@@ -279,7 +279,7 @@ _Not available anymore, please switch to Google Ad Manager_
 
 - Some other minor bugs have been fixes.
 
-## 1.5.6 Fenix   \|   _04 July 2022_
+## 1.5.6 Fenix *04 July 2022*{:.release-date }
 
 ### Behavioral Changes
 
@@ -312,7 +312,7 @@ slots. _It is recommended to keep it in `Optimized`, so Google chooses the best 
 
 - Some other minor bugs have been fixes.
 
-## 1.5B.0 Fenix   \|   _13 July 2022_
+## 1.5B.0 Fenix *13 July 2022*{:.release-date }
 
 ### Behavioral Changes
 
@@ -325,7 +325,7 @@ slots. _It is recommended to keep it in `Optimized`, so Google chooses the best 
 
 - Some other minor bugs have been fixes.
 
-## 1.5B.1 Fenix   \|   _31 July 2022_
+## 1.5B.1 Fenix *31 July 2022*{:.release-date }
 
 ### Bugs Fixed
 
@@ -337,7 +337,7 @@ slots. _It is recommended to keep it in `Optimized`, so Google chooses the best 
 
 - Some other minor bugs have been fixes.
 
-## 1.5B.2 Fenix   \|   _08 October 2022_
+## 1.5B.2 Fenix *08 October 2022*{:.release-date }
 
 ### Major Changes
 
@@ -359,7 +359,7 @@ slots. _It is recommended to keep it in `Optimized`, so Google chooses the best 
 
 * [Fix read permission asked in CloudDB.GotValue on Android 12](https://github.com/mit-cml/appinventor-sources/pull/2726)
 
-## 1.5B.3 Fenix   \|   _12 February 2023_
+## 1.5B.3 Fenix *12 February 2023*{:.release-date }
 
 ### Components Changes
 
@@ -374,7 +374,7 @@ _This component no longer serves ads, please switch to Google Ad Manager._
 
 - Some other minor bugs have been fixes.
 
-## 1.5C.0 Fenix   \|   _12 February 2023_
+## 1.5C.0 Fenix *12 February 2023*{:.release-date }
 
 ### Components Changes
 
@@ -383,7 +383,7 @@ _This component no longer serves ads, please switch to Google Ad Manager._
 - Deprecated **Unity Ads** components.
   _Current SDK is not suitable for Kodular compatibility._
 
-### Bugs Fixed   \|   _15 October 2023_
+### Bugs Fixed *15 October 2023*{:.release-date }
 
 - Sound files were never loaded from EXTERNAL_APP_FILES_DIRECTORY.
 
@@ -419,7 +419,7 @@ _This component no longer serves ads, please switch to Google Ad Manager._
 
 - Some other minor bugs have been fixed.
 
-## 1.5C.3 Fenix   \|   _31 March 2024_
+## 1.5C.3 Fenix *31 March 2024*{:.release-date }
 
 ### Library Upgrades
 
@@ -431,7 +431,7 @@ _This component no longer serves ads, please switch to Google Ad Manager._
 
 - Some other minor bugs have been fixed.
 
-## 1.5D.0 Fenix   \|   _3 November 2024_
+## 1.5D.0 Fenix *3 November 2024*{:.release-date }
 
 ### Main Changes
 
@@ -445,7 +445,7 @@ _This component no longer serves ads, please switch to Google Ad Manager._
 
 * Other minor bugs have been fixed.
 
-## 1.5D.1 Fenix   \|   _9 February 2025_
+## 1.5D.1 Fenix *9 February 2025*{:.release-date }
 
 ### Library Upgrades
 
@@ -460,7 +460,7 @@ _This component no longer serves ads, please switch to Google Ad Manager._
 * Various crashes when testing via USB.
 * Other minor bugs have been fixed.
 
-## 1.5D.2 Fenix   \|   _23 March 2025_
+## 1.5D.2 Fenix *23 March 2025*{:.release-date }
 
 ### New Features
 
@@ -481,7 +481,7 @@ _This component no longer serves ads, please switch to Google Ad Manager._
 
 * `Flags.initialize` issue for Google Ad Manager is still on ongoing investigation. It seems to be an issue in the SDK.
 
-## 1.5D.3 Fenix   \|   _13 May 2025_
+## 1.5D.3 Fenix *13 May 2025*{:.release-date }
 
 ### Bugs Fixed
 
@@ -490,7 +490,7 @@ _This component no longer serves ads, please switch to Google Ad Manager._
 * Fixed issues with Premium subscription not being activated temporarily.
 * Other minor bugs have been fixed.
 
-## 1.5D.4 Fenix   \|   _13 July 2025_
+## 1.5D.4 Fenix *13 July 2025*{:.release-date }
 
 ### Bugs Fixed
 

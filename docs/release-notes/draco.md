@@ -2,7 +2,7 @@
 
 ![Kodular Draco](https://assets.kodular.io/images/creator/versions/draco.png)
 
-## 1.3 Draco   \|   _13 January 2019_
+## 1.3 Draco *13 January 2019*{:.release-date }
 
 ### Major Changes
 
@@ -176,7 +176,7 @@ _Find more about this [HERE](https://community.kodular.io/t/chameleon-ads-what-i
 
 &nbsp;
 
-## 1.3.1 Draco   \|   _19 January 2019_
+## 1.3.1 Draco *19 January 2019*{:.release-date }
 
 ### UI Changes
 
@@ -232,7 +232,7 @@ _Find more about this [HERE](https://community.kodular.io/t/chameleon-ads-what-i
 
 &nbsp;
 
-## 1.3B.0 Draco   \|   _03 February 2019_
+## 1.3B.0 Draco *03 February 2019*{:.release-date }
 
 ### Major Changes
 
@@ -407,7 +407,7 @@ _Other minor bugs which were not listed here have been fixed too, improving code
 
 &nbsp;
 
-## 1.3B.1 Draco   \|   _12 February 2019_
+## 1.3B.1 Draco *12 February 2019*{:.release-date }
 
 ### Major Changes
 
@@ -506,7 +506,7 @@ _Other minor bugs which were not listed here have been fixed too, improving code
 
 &nbsp;
 
-## 1.3B.2 Draco   \|   _27 March 2019_
+## 1.3B.2 Draco *27 March 2019*{:.release-date }
 
 ### Major Changes
 
@@ -608,7 +608,7 @@ _Other minor bugs which were not listed here have been fixed too, improving code
 
 &nbsp;
 
-## 1.3B.3 Draco   \|   _01 May 2019_
+## 1.3B.3 Draco *01 May 2019*{:.release-date }
 
 ### Major Changes
 
@@ -696,7 +696,7 @@ _Other minor bugs which were not listed here have been fixed too, improving code
 
 &nbsp;
 
-## 1.3B.4 Draco   \|   _02 May 2019_
+## 1.3B.4 Draco *02 May 2019*{:.release-date }
 
 ### Major Changes
 
@@ -724,7 +724,7 @@ _Other minor bugs which were not listed here have been fixed too, improving code
 
 &nbsp;
 
-## 1.3C.0 Draco   \|   _05 June 2019_
+## 1.3C.0 Draco *05 June 2019*{:.release-date }
 
 ### Major Changes
 
@@ -744,7 +744,7 @@ _Other minor bugs which were not listed here have been fixed too, improving code
 
 &nbsp;
 
-## 1.3C.1 Draco   \|   _06 June 2019_
+## 1.3C.1 Draco *06 June 2019*{:.release-date }
 
 ### Bugs Fixed
 
@@ -755,7 +755,7 @@ _Other minor bugs which were not listed here have been fixed too, improving code
 
 &nbsp;
 
-## 1.3C.2 Draco   \|   _17 June 2019_
+## 1.3C.2 Draco *17 June 2019*{:.release-date }
 
 ### Major Changes
 

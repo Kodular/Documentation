@@ -463,3 +463,17 @@ img[src*="#phInline"] {
 .md-source-file {
   color: var(--kd-fg-light);
 }
+
+/* Release dates. The version headings in the release notes and the links on their index carry
+ * the date as a caption beside the version: upright, regular, in the light foreground, with
+ * the middot drawn here instead of written into the pages. */
+.md-typeset .release-date {
+  font-style: normal;
+  font-weight: 400;
+  color: var(--kd-fg-light);
+}
+
+.md-typeset .release-date::before {
+  content: "·";
+  margin: 0 0.45em;
+}
