@@ -2,7 +2,7 @@
 
 ![Kodular Andromeda](https://assets.kodular.io/images/creator/versions/andromeda.png)
 
-## 1.0 Andromeda *22 June 2018*{:.release-date }
+## 1.0 Andromeda<span class="release-date"> 22 June 2018</span>
 
 ### Major Changes
 
@@ -298,7 +298,7 @@
 	* `Requires Device Idle` _Customizable from Blocks_
 	![image](https://cdn.community.kodular.io/original/2X/f/f22c7dc033713aa8362b3521f40a4290ac1d094b.png)
 
-## 1.0.1 Andromeda *23 June 2018*{:.release-date }
+## 1.0.1 Andromeda<span class="release-date"> 23 June 2018</span>
 
 ### Bugs Fixed
 
@@ -307,7 +307,7 @@
 * Fixed: ListViews
 * Fixed: Random crashes using some components
 
-## 1.0.2 Andromeda *28 June 2018*{:.release-date }
+## 1.0.2 Andromeda<span class="release-date"> 28 June 2018</span>
 
 ### New Blocks
 
@@ -327,7 +327,7 @@
 
 
 
-## 1.0.3 Andromeda *19 July 2018*{:.release-date }
+## 1.0.3 Andromeda<span class="release-date"> 19 July 2018</span>
 
 ### UI Changes
 
@@ -355,7 +355,7 @@
 
 
 
-## 1.0.4 Andromeda *28 July 2018*{:.release-date }
+## 1.0.4 Andromeda<span class="release-date"> 28 July 2018</span>
 
 ### UI Changes
 
@@ -380,7 +380,7 @@
 
 
 
-## 1.0.5 Andromeda *14 August 2018*{:.release-date }
+## 1.0.5 Andromeda<span class="release-date"> 14 August 2018</span>
 
 ### UI Changes
 

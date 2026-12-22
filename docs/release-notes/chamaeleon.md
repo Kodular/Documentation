@@ -2,7 +2,7 @@
 
 ![Kodular Chamaeleon](https://assets.kodular.io/images/creator/versions/chamaeleon.png)
 
-## 1.2 Chamaeleon *27 October 2018*{:.release-date }
+## 1.2 Chamaeleon<span class="release-date"> 27 October 2018</span>
 
 ### Major Changes
 
@@ -86,7 +86,7 @@
 	- `Show Statusbar`: shows or hides the statusbar
 		![image|277x68](https://cdn.community.kodular.io/original/2X/e/ec1ec3e961fda565179256794eab3f8370e42c9b.png)
 
-## 1.2.1 Chamaeleon *23 November 2018*{:.release-date }
+## 1.2.1 Chamaeleon<span class="release-date"> 23 November 2018</span>
 
 ### Improvements
 
