@@ -2,7 +2,7 @@
 
 ![Kodular Butterfly](https://assets.kodular.io/images/creator/versions/butterfly.png)
 
-## 1.1 Butterfly<span class="release-date"> 19 August 2018</span>
+## 1.1 Butterfly *19 August 2018*{:.release-date }
 
 ### Major Changes
 
@@ -147,7 +147,7 @@
     - `Cursor Visible`
     ![image](https://cdn.community.kodular.io/original/2X/7/7482940888ab2ab79ac65ecc3b336e27a741c304.png)
 
-## 1.1.1 Butterfly<span class="release-date"> 23 August 2018</span>
+## 1.1.1 Butterfly *23 August 2018*{:.release-date }
 
 ### **UI Changes**
 
@@ -187,7 +187,7 @@
 - [Sound.java line 277 · Issue #462 · Kodular/BugsTracker · GitHub](https://github.com/Kodular/BugsTracker/issues/462)
 - [ViewGroup.java line 4404 · Issue #511 · Kodular/BugsTracker · GitHub](https://github.com/Kodular/BugsTracker/issues/511)
 
-## 1.1.2 Butterfly<span class="release-date"> 15 September 2018</span>
+## 1.1.2 Butterfly *15 September 2018*{:.release-date }
 
 ### UI Changes
 
@@ -260,7 +260,7 @@ _[Formatter.java line 2522 · Issue #28 · Kodular/BugsTracker · GitHub](https:
 - **_500 Internal Error_** on URLs (`accessing to /b`)
 _[Fix a 500 Error · mit-cml/appinventor-sources@49c25e7 · GitHub](https://github.com/mit-cml/appinventor-sources/commit/49c25e75987380cd47eed11bdab55b908860b052)_
 
-## 1.1.3 Butterfly<span class="release-date"> 04 October 2018</span>
+## 1.1.3 Butterfly *04 October 2018*{:.release-date }
 
 ### Improvements
 
@@ -310,7 +310,7 @@ _[Fix a 500 Error · mit-cml/appinventor-sources@49c25e7 · GitHub](https://gith
 - **_FusionTables_** component causing the same issue as Notifier (`is your activity running?`)
 [WindowManagerGlobal.java line 552 · Issue #1694 · Kodular/BugsTracker · GitHub](https://github.com/Kodular/BugsTracker/issues/1694)
 
-## 1.1.4 Butterfly<span class="release-date"> 05 October 2018</span>
+## 1.1.4 Butterfly *05 October 2018*{:.release-date }
 
 ### Bugs Fixed
 

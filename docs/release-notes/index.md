@@ -8,14 +8,14 @@
 
 ## Older Releases
 
-### [1.0 Andromeda<span class="release-date"> 22 June 2018</span>](andromeda.md)
+### [1.0 Andromeda *22 June 2018*{:.release-date }](andromeda.md)
 
-### [1.1 Butterfly<span class="release-date"> 19 August 2018</span>](butterfly.md)
+### [1.1 Butterfly *19 August 2018*{:.release-date }](butterfly.md)
 
-### [1.2 Chamaeleon<span class="release-date"> 26 October 2018</span>](chamaeleon.md)
+### [1.2 Chamaeleon *26 October 2018*{:.release-date }](chamaeleon.md)
 
-### [1.3 Draco<span class="release-date"> 13 January 2019</span>](draco.md)
+### [1.3 Draco *13 January 2019*{:.release-date }](draco.md)
 
-### [1.4 Eagle<span class="release-date"> 17 August 2019</span>](eagle.md)
+### [1.4 Eagle *17 August 2019*{:.release-date }](eagle.md)
 
-### [1.5 Fenix<span class="release-date"> 15 July 2021</span>](fenix.md)
+### [1.5 Fenix *15 July 2021*{:.release-date }](fenix.md)
