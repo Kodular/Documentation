@@ -466,7 +466,10 @@ img[src*="#phInline"] {
 
 /* Release dates. The version headings in the release notes and the links on their index carry
  * the date as a caption beside the version: upright, regular, in the light foreground, with
- * the middot drawn here instead of written into the pages. */
+ * the middot drawn here instead of written into the pages. The pages keep a word space before
+ * the date so the extracted text (contents, search) does not glue version and date together,
+ * so the dot's left margin only tops that space up to the right one: Jost's space is about
+ * 0.31em wide. */
 .md-typeset .release-date {
   font-style: normal;
   font-weight: 400;
@@ -475,5 +478,5 @@ img[src*="#phInline"] {
 
 .md-typeset .release-date::before {
   content: "·";
-  margin: 0 0.45em;
+  margin: 0 0.45em 0 0.14em;
 }
