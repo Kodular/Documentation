@@ -474,6 +474,7 @@ img[src*="#phInline"] {
   font-style: normal;
   font-weight: 400;
   color: var(--kd-fg-light);
+  user-select: none;
 }
 
 .md-typeset .release-date::before {
