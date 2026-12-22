@@ -23,7 +23,7 @@ nav = [
           "release-notes/index.md",
           { "2026.05" = "release-notes/202605.md" },
           { "2025.10" = "release-notes/202510.md" },
-          { "2025.8" = "release-notes/202508.md" },
+          { "2025.08" = "release-notes/202508.md" },
           { "Fenix" = "release-notes/fenix.md" },
           { "Eagle" = "release-notes/eagle.md" },
           { "Draco" = "release-notes/draco.md" },
