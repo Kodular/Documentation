@@ -2,7 +2,7 @@
 
 ![Kodular Eagle](https://assets.kodular.io/images/creator/versions/eagle2.png)
 
-## 1.4 Eagle   \|   _17 August 2019_
+## 1.4 Eagle *17 August 2019*{:.release-date }
 
 ### Major Changes
 
@@ -461,7 +461,7 @@ _Currently using latest version (5.4.1)_
 
 &nbsp;
 
-## 1.4.1 Eagle   \|   _25 August 2019_
+## 1.4.1 Eagle *25 August 2019*{:.release-date }
 
 ### Major Changes
 
@@ -539,7 +539,7 @@ _Currently using latest version (5.4.1)_
 
 &nbsp;
 
-## 1.4.2 Eagle   \|   _22 September 2019_
+## 1.4.2 Eagle *22 September 2019*{:.release-date }
 
 ### Major Changes
 
@@ -589,7 +589,7 @@ _Currently using latest version (5.4.1)_
 
 &nbsp;
 
-## 1.4B.0 Eagle   \|   _03 January 2020_
+## 1.4B.0 Eagle *03 January 2020*{:.release-date }
 
 ### Major Changes
 
